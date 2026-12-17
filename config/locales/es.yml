@@ -1,0 +1,4 @@
+es:
+  locale:
+    name: "Español"
+    name_with_error: "Español (¡error!)"
