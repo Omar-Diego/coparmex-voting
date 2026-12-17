@@ -1,0 +1,33 @@
+services:
+  app:
+    image: ghcr.io/decidim/decidim:0.32.3
+    volumes:
+      - .:/app
+      - bundle:/usr/local/bundle
+      - node_modules:/app/node_modules
+    environment:
+      - PORT=3000
+      - DATABASE_HOST=pg
+      - DATABASE_USERNAME=postgres
+      - DATABASE_PASSWORD=postgres
+      - REDIS_URL=redis://redis:6379/0
+      - RAILS_ENV=development
+    ports:
+      - "3000:3000"
+    depends_on:
+      - pg
+      - redis
+    command: bundle exec puma -b tcp://0.0.0.0:3000
+  pg:
+    image: postgres:16-alpine
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+    volumes:
+      - pg-data:/var/lib/postgresql/data
+  redis:
+    image: redis:7-alpine
+volumes:
+  node_modules: {}
+  bundle: {}
+  pg-data: {}
