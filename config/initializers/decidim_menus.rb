@@ -2,7 +2,7 @@
 
 # Hide Participatory Processes from public and admin navigation using Decidim's Menu API.
 Rails.application.config.after_initialize do
-  %i[menu mobile_menu home_content_block_menu admin_menu_modules].each do |menu_name|
+  [:menu, :mobile_menu, :home_content_block_menu, :admin_menu_modules].each do |menu_name|
     Decidim.menu menu_name do |menu|
       menu.remove_item :participatory_processes
     end
