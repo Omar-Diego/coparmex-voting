@@ -209,10 +209,51 @@ es:
       pages:
         home:
           highlighted_assemblies:
-            active_spaces: Estados activos
+            active_spaces: Elige tu estado
             see_all_spaces: Ver todos los estados
       show:
         social_networks_title: Visita el estado en
+    content_blocks:
+      coparmex_help_faq:
+        name: "COPARMEX · Preguntas frecuentes"
+      coparmex_institutional_trust:
+        name: "COPARMEX · Respaldo institucional"
+      coparmex_voting_process:
+        name: "COPARMEX · Cómo votar paso a paso"
+    coparmex:
+      home:
+        help_faq:
+          a1: "Pueden votar las personas socias cuyo correo electrónico esté incluido en el padrón CSV autorizado por su Centro Empresarial para la elección vigente."
+          a2: "Sí. El portal valida tu elegibilidad contra el padrón para garantizar un voto único por socio sin mostrar el sentido de tu voto a otros participantes."
+          a3: "Cada estado se habilita progresivamente conforme su Centro Empresarial activa su espacio en la plataforma. Si tu entidad aún no aparece, consulta directamente con tu centro local."
+          a4: "Verifica que ingreses con el correo registrado ante tu Centro Empresarial. Si el problema persiste, solicita la revisión al administrador estatal antes del cierre de la jornada."
+          cta_help: Consultar centro de ayuda
+          lead: "Respuestas directas sobre el padrón de votantes, confidencialidad del voto y activación de nuevos Centros Empresariales."
+          q1: "¿Quién puede votar en una elección estatal?"
+          q2: "¿Mi voto es confidencial?"
+          q3: "¿Por qué aún no aparece mi estado?"
+          q4: "¿Qué hago si mi correo no figura en el padrón?"
+          title: Preguntas frecuentes sobre las votaciones
+        institutional_trust:
+          lead: "La Confederación Patronal de la República Mexicana es un sindicato patronal independiente, apartidista y de afiliación voluntaria fundado en 1929. Este portal ofrece a cada Centro Empresarial un canal propio para realizar elecciones y consultas con censo verificado."
+          pillar_1_text: "Cada Centro Empresarial carga y actualiza su censo CSV para cada elección sin mezclar votantes entre entidades."
+          pillar_1_title: Padrón verificado por estado
+          pillar_2_text: "La validación por correo electrónico asegura un solo voto por socio autorizado y evita duplicidades."
+          pillar_2_title: Un voto único por persona autorizada
+          pillar_3_text: "Cada sede estatal administra sus elecciones y módulos contratados dentro de su propio espacio independiente."
+          pillar_3_title: Gestión autónoma por Centro Empresarial
+          reach: "Su red nacional agrupa a más de 36,000 empresas en más de 70 Centros Empresariales del país, que representan cerca del 30% del PIB nacional y 4.8 millones de empleos formales."
+          title: Respaldo institucional de COPARMEX
+        voting_process:
+          image_alt: "Calle del Centro Histórico de Santiago de Querétaro"
+          lead: "Participa en las votaciones de tu Centro Empresarial en tres pasos claros, desde cualquier dispositivo y con validación por padrón."
+          step_1_text: "Elige el espacio de tu entidad en el directorio para consultar las votaciones y convocatorias vigentes de tu localidad."
+          step_1_title: "1. Elige tu Centro Empresarial"
+          step_2_text: "Accede con el correo electrónico registrado en el censo autorizado de tu elección para confirmar tu elegibilidad."
+          step_2_title: "2. Valida tu correo en el padrón"
+          step_3_text: "Registra tu voto de forma confidencial dentro del horario oficial de la jornada electoral."
+          step_3_title: "3. Emite tu voto en línea"
+          title: Cómo participar en una votación
     download_your_data:
       show:
         assemblies: Exportar los estados
@@ -241,12 +282,25 @@ es:
           not_found: "No se encontró el estado en la base de datos (ID: %{id})"
     menu:
       assemblies: Estados
+    pages:
+      home:
+        footer_sub_hero:
+          footer_sub_hero_headline: "Bienvenido al %{organization}."
+        hero:
+          participate: Elegir mi estado
+          participate_title: Elegir tu estado para consultar y participar en las votaciones
+          welcome: "%{organization}"
     participatory_processes:
       show:
         related_assemblies: Estados relacionados
     statistics:
       assemblies_count: Estados
       assemblies_count_tooltip: El número de estados públicos activos en la plataforma.
+    system:
+      titles:
+        coparmex_login_title: "COPARMEX · Iniciar sesión (Sistema)"
+        coparmex_page_title: "COPARMEX · Sistema"
+        coparmex_panel: "Administración del sistema"
   layouts:
     decidim:
       assemblies:
@@ -260,3 +314,7 @@ es:
           assemblies:
             one: "%{count} estado"
             other: "%{count} estados"
+      footer:
+        coparmex_rights: Confederación Patronal de la República Mexicana.
+        decidim_title: COPARMEX
+        source_code_agpl: Código fuente (AGPLv3)

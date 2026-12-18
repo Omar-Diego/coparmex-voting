@@ -1,0 +1,8 @@
+<%= link_to root_path, class: "hidden md:flex coparmex-system-brand" do %>
+  <%= image_pack_tag "media/images/logo-white.png", alt: "COPARMEX", class: "coparmex-system-brand__logo" %>
+  <span class="coparmex-system-brand__label"><%= t("decidim.system.titles.coparmex_panel") %></span>
+<% end %>
+
+<%= main_menu.render %>
+
+<%= render partial: "layouts/decidim/system/login_items" %>

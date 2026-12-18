@@ -1,8 +1,407 @@
-// This is a file that can be overridden by the application in order to override styles
-// Notice that this file is included at the very end of the stylesheets packs to have
-// more priority
-//
-// To override the Tailwind CSS configuration you can do so by following the instructions
-// available at https://docs.decidim.org/en/develop/customize/styles.html#_tailwind_css
-//
-// By default this is empty.
+// COPARMEX visual identity layered over Decidim 0.32.3 Tailwind styles.
+// Palette extracted from the official national COPARMEX logo:
+//   Primary (deep navy):  #232D69
+//   Secondary (royal):    #3251A3
+//   Tertiary (cerulean):  #3370B7
+//   Editorial alabaster:  #F7F8FB
+//   Midnight navy:        #171F4A
+
+::selection {
+  background-color: rgba(50, 81, 163, 0.16);
+  color: #232D69;
+}
+
+input,
+textarea {
+  caret-color: #3251A3;
+}
+
+// Header: restrained national logo with breathing room
+header {
+  #header-container {
+    border-bottom: 1px solid rgba(35, 45, 105, 0.1);
+  }
+
+  .main-bar {
+    height: 4.25rem;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+
+    @media (min-width: 1024px) {
+      height: 5rem;
+      padding-top: 1rem;
+      padding-bottom: 1rem;
+    }
+  }
+
+  .main-bar__logo {
+    max-width: 9.75rem;
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      padding-block: 0.375rem;
+    }
+
+    img {
+      max-height: 1.55rem;
+      width: auto;
+      object-fit: contain;
+    }
+  }
+
+  .main-bar__logo-mobile {
+    img {
+      max-height: 1.65rem;
+      width: auto;
+    }
+  }
+
+  // Ensure WCAG AA contrast on #3370B7 cerulean admin bar
+  .admin-bar {
+    &__title {
+      color: #FFFFFF;
+    }
+
+    &__button {
+      color: #FFFFFF;
+      background-color: rgba(255, 255, 255, 0.18);
+
+      &:hover {
+        background-color: rgba(35, 45, 105, 0.45);
+      }
+    }
+  }
+}
+
+// Keep native Decidim hero clean and natural (no blue wash, no button glow)
+.hero {
+  height: 52vh;
+  min-height: 22rem;
+  max-height: 32rem;
+  gap: 2rem;
+
+  &__container {
+    background-image: linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0.58) 0%,
+        rgba(0, 0, 0, 0.42) 60%,
+        rgba(0, 0, 0, 0.34) 100%
+      ),
+      var(--hero-image);
+    background-position: center 46%;
+    background-size: cover;
+  }
+
+  &__title {
+    max-width: 18ch;
+    text-wrap: balance;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+}
+
+// Homepage state selection section (flat native Decidim cards, no hover glow)
+#highlighted-assemblies {
+  padding-top: 4rem;
+  padding-bottom: 4.5rem;
+
+  .home__section-title {
+    color: #232D69;
+    letter-spacing: -0.02em;
+  }
+
+  .card__grid {
+    background-color: #FFFFFF;
+
+    .card__grid-text h3 {
+      color: #232D69;
+    }
+  }
+}
+
+// Shared editorial bands
+.coparmex-band {
+  width: 100%;
+
+  &--alabaster {
+    background-color: #F7F8FB;
+  }
+
+  &--white {
+    background-color: #FFFFFF;
+  }
+
+  &--navy {
+    background-color: #232D69;
+    color: #FFFFFF;
+  }
+
+  &__inner {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+
+    @media (min-width: 768px) {
+      padding-top: 5.5rem;
+      padding-bottom: 5.5rem;
+    }
+  }
+}
+
+.coparmex-section {
+  &__title {
+    margin: 0 0 1rem;
+    color: #232D69;
+    font-size: clamp(1.625rem, 2.5vw, 2.25rem);
+    font-weight: 700;
+    line-height: 1.18;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+
+    &--light {
+      color: #FFFFFF;
+    }
+  }
+
+  &__lead {
+    margin: 0;
+    max-width: 56ch;
+    color: #475569;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+  }
+}
+
+// Section 3: How voting works (flat 2-column split + plain ordered list)
+.coparmex-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: start;
+
+  @media (min-width: 1024px) {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    gap: 4rem;
+  }
+
+  &__media {
+    overflow: hidden;
+    border-radius: 0.25rem;
+    aspect-ratio: 4 / 3;
+    background-color: #E2E8F0;
+  }
+
+  &__photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+}
+
+.coparmex-steps {
+  list-style: none;
+  margin: 2rem 0 0;
+  padding: 0;
+  border-top: 1px solid rgba(35, 45, 105, 0.14);
+
+  &__item {
+    padding: 1.25rem 0;
+    border-bottom: 1px solid rgba(35, 45, 105, 0.14);
+  }
+
+  &__title {
+    margin: 0 0 0.375rem;
+    color: #232D69;
+    font-size: 1.125rem;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  &__text {
+    margin: 0;
+    color: #475569;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+}
+
+// Section 4: Institutional trust band (Deep Navy, plain editorial prose)
+.coparmex-trust {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: start;
+
+  @media (min-width: 1024px) {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: 4.5rem;
+  }
+
+  &__lead {
+    margin: 0 0 1.25rem;
+    max-width: 54ch;
+    color: rgba(255, 255, 255, 0.92);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+  }
+
+  &__body {
+    margin: 0;
+    max-width: 54ch;
+    color: rgba(255, 255, 255, 0.84);
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+
+  &__pillars {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  &__pillar {
+    padding: 1.375rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  &__pillar-title {
+    margin: 0 0 0.375rem;
+    color: #FFFFFF;
+    font-size: 1.125rem;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  &__pillar-text {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.86);
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+}
+
+// Section 5: FAQ & Help (exclusive accordion)
+.coparmex-faq {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: start;
+
+  @media (min-width: 1024px) {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: 4.5rem;
+  }
+
+  &__actions {
+    margin-top: 1.75rem;
+  }
+
+  &__list {
+    border-top: 1px solid rgba(35, 45, 105, 0.16);
+  }
+
+  &__item {
+    border-bottom: 1px solid rgba(35, 45, 105, 0.16);
+
+    &[open] .coparmex-faq__toggle::after {
+      transform: rotate(90deg);
+      opacity: 0;
+    }
+  }
+
+  &__question {
+    list-style: none;
+    cursor: pointer;
+    min-height: 3.5rem;
+    padding: 1.125rem 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    color: #232D69;
+    font-size: 1.0625rem;
+    font-weight: 700;
+    line-height: 1.4;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &:hover {
+      color: #3251A3;
+    }
+
+    &:focus-visible {
+      outline: 2px solid #3370B7;
+      outline-offset: 4px;
+      border-radius: 2px;
+    }
+  }
+
+  &__toggle {
+    position: relative;
+    flex: none;
+    width: 1rem;
+    height: 1rem;
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background-color: #3251A3;
+      transition: transform 160ms ease-out, opacity 160ms ease-out;
+    }
+
+    &::after {
+      transform: rotate(90deg);
+    }
+  }
+
+  &__answer {
+    margin: 0 0 1.25rem;
+    max-width: 64ch;
+    color: #475569;
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+}
+
+// Institutional COPARMEX deep navy footer
+footer {
+  .main-footer {
+    background-color: #232D69;
+
+    &__top img {
+      max-height: 2rem;
+      width: auto;
+    }
+
+    &__down {
+      border-top-color: rgba(255, 255, 255, 0.16);
+    }
+  }
+
+  .mini-footer {
+    background-color: #171F4A;
+
+    &__content {
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      font-size: 0.8125rem;
+      color: rgba(255, 255, 255, 0.84);
+    }
+
+    &__legal-link {
+      color: rgba(255, 255, 255, 0.84);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+
+      &:hover {
+        color: #FFFFFF;
+      }
+    }
+  }
+}

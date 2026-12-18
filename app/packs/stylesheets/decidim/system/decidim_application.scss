@@ -1,0 +1,56 @@
+// COPARMEX visual identity for Decidim System (/system — System Administrator).
+
+:root {
+  --primary: #232D69;
+  --primary-rgb: 35 45 105;
+  --secondary: #3251A3;
+  --secondary-rgb: 50 81 163;
+  --tertiary: #3370B7;
+  --tertiary-rgb: 51 112 183;
+}
+
+aside#aside-system {
+  background-color: #232D69;
+}
+
+.coparmex-system-brand {
+  background-color: #171F4A;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 1.5rem 1.25rem;
+  flex-direction: column;
+  gap: 0.5rem;
+
+  &__logo {
+    max-height: 1.65rem;
+    width: auto;
+    align-self: flex-start;
+    object-fit: contain;
+  }
+
+  &__label {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+}
+
+.main-nav {
+  li {
+    &:hover,
+    &.active {
+      background-color: #171F4A;
+    }
+
+    &.active {
+      border-left-color: #3370B7;
+    }
+  }
+}
+
+.coparmex-system-login-logo {
+  max-height: 2rem;
+  width: auto;
+  object-fit: contain;
+}
