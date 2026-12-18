@@ -89,6 +89,39 @@ class Phase2StateModelTest < ActiveSupport::TestCase
     end
   end
 
+  test "Assembly Admin cannot access global moderations or newsletters" do
+    assert_not admin_allowed?(@state_admin, :read, :global_moderation)
+    assert_not admin_allowed?(@state_admin, :index, :newsletter)
+    assert_not admin_allowed?(@state_admin, :create, :newsletter)
+
+    assert admin_allowed?(@org_admin, :read, :global_moderation)
+    assert admin_allowed?(@org_admin, :index, :newsletter)
+  end
+
+  test "AssembliesController collection only lists assigned states for Assembly Admin" do
+    other_assembly = Decidim::Assembly.create!(
+      organization: @organization,
+      title: { "es" => "Jalisco", "en" => "Jalisco" },
+      subtitle: { "es" => "Otra cámara", "en" => "Other chamber" },
+      short_description: { "es" => "Corta", "en" => "Short" },
+      description: { "es" => "Completa", "en" => "Full" },
+      slug: "jalisco-#{SecureRandom.hex(3)}",
+      published_at: Time.current
+    )
+
+    state_admin = @state_admin
+    state_controller = Decidim::Assemblies::Admin::AssembliesController.new
+    state_controller.define_singleton_method(:current_user) { state_admin }
+    assert_equal [@assembly.id], state_controller.send(:collection).pluck(:id)
+
+    org_admin = @org_admin
+    org_controller = Decidim::Assemblies::Admin::AssembliesController.new
+    org_controller.define_singleton_method(:current_user) { org_admin }
+    org_ids = org_controller.send(:collection).pluck(:id)
+    assert_includes org_ids, @assembly.id
+    assert_includes org_ids, other_assembly.id
+  end
+
   test "Assembly Admin retains Elections admin permissions" do
     component = Decidim::Component.create!(
       participatory_space: @assembly,
@@ -207,6 +240,18 @@ class Phase2StateModelTest < ActiveSupport::TestCase
       user,
       permission_action,
       current_participatory_space: @assembly
+    ).permissions
+    result.allowed?
+  rescue Decidim::PermissionAction::PermissionNotSetError
+    false
+  end
+
+  def admin_allowed?(user, action, subject)
+    permission_action = Decidim::PermissionAction.new(scope: :admin, action:, subject:)
+    result = Decidim::Admin::Permissions.new(
+      user,
+      permission_action,
+      current_organization: @organization
     ).permissions
     result.allowed?
   rescue Decidim::PermissionAction::PermissionNotSetError

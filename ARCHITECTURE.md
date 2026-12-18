@@ -28,7 +28,7 @@ Reemplazar Slido por una plataforma propia (sin costo de licencias) basada en **
    - El **Propietario** (`Admin de Organización`) crea un Estado (`Assembly`) cuando contrata (ej. Querétaro primero, luego Jalisco) y asigna a su responsable como **`Assembly Admin`**.
    - Cada usuario entra al portal global, selecciona su estado y ve únicamente lo de ese estado.
 4. **Módulos diferenciados por estado (funcionalidades contratadas):**
-   - Override de permisos en `config/initializers/decidim_state_admin_permissions.rb`: revocar `:create`, `:destroy`, `:soft_delete`, `:manage_trash` y `:restore` sobre `:component` para `Assembly Admin` (`!user.admin?`).
+   - Override de permisos en `config/initializers/decidim_state_admin_permissions.rb`: revocar `:create`, `:destroy`, `:soft_delete`, `:manage_trash` y `:restore` sobre `:component`, bloquear `:global_moderation` y `:newsletter`, y limitar el listado de estados en `/admin/assemblies` únicamente a los asignados al `Assembly Admin` (`!user.admin?`).
    - El Propietario activa únicamente los componentes contratados en cada estado (ej. Querétaro: `Elecciones` + `Debates`; Jalisco: solo `Elecciones`).
    - Al no tener botón "Agregar componente" ni acciones de borrado/papelera, el admin de Jalisco solo ve y gestiona `Elecciones`.
 5. **Proteger nombre y URL del estado:**
