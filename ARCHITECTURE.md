@@ -34,6 +34,14 @@ Reemplazar Slido por una plataforma propia (sin costo de licencias) basada en **
 5. **Proteger nombre y URL del estado:**
    - Override en servidor (`config/initializers/decidim_state_identity_protection.rb`, protegiendo `AssembliesController#assembly_params` y `UpdateAssembly#attributes`) y bloqueo visual en `app/views/decidim/assemblies/admin/assemblies/edit.html.erb` para impedir que `Assembly Admin` edite `title` y `slug` del estado (solo editable por el Propietario).
 
+### Fase 3 — Preparación a Producción y Pulido (SIGUIENTE, después de mergear Fase 2)
+1. **Producción y envío de correos (SMTP):**
+   - Configurar variables de entorno de producción, proveedor SMTP confiable (SES, Postmark, Brevo o SMTP institucional), ActiveJob/Redis y despliegue con BD limpia (sin datos semilla).
+2. **Branding y portada del portal Coparmex:**
+   - Configurar logo, colores y página de inicio centrada en la selección de Estado (desactivar bloques de inicio no usados como Procesos destacados).
+3. **Simplificación opcional del panel estatal:**
+   - Ocultar pestañas internas no usadas por admins estatales (*Miembros*, *Adjuntos*, *Moderaciones*) y ajustar textos menores en `config/locales/es.yml` (ej. `"Administradora"` → `"Administrador"`).
+
 ## 4. Riesgos Operativos a Resolver Antes de Producción
 - **SMTP:** usar proveedor confiable (SES, Postmark, Brevo o SMTP institucional) para evitar límites diarios bajos o correos de validación en spam.
 - **Cuentas globales vs. voto por estado:** las cuentas de usuario en Decidim son globales por organización; el control estricto de quién puede votar en cada estado se aplica mediante el **censo CSV** de cada elección.
