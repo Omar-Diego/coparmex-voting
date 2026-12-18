@@ -2,13 +2,24 @@
 
 # Restrict state admins (Assembly Admin) to their assigned state's enabled
 # modules: no creating/deleting components, no global moderations or
-# newsletters, and only their assigned states visible in the admin list.
+# newsletters, no internal tabs (members, attachments, moderations), and only
+# their assigned states visible in the admin list.
 module StateAdminComponentPermissions
   RESTRICTED_COMPONENT_ACTIONS = [:create, :destroy, :soft_delete, :manage_trash, :restore].freeze
+  HIDDEN_STATE_ADMIN_SUBJECTS = [:attachment, :attachment_collection, :moderation, :space_member].freeze
+
+  def user_can_read_members?
+    return super if user.admin?
+    return disallow! if permission_action.subject == :space_member && can_manage_assembly?(role: :admin)
+
+    super
+  end
 
   def assembly_admin_action?
     return false if user.admin?
     return false unless can_manage_assembly?(role: :admin)
+
+    return disallow! if HIDDEN_STATE_ADMIN_SUBJECTS.include?(permission_action.subject)
 
     if permission_action.subject == :component &&
        RESTRICTED_COMPONENT_ACTIONS.include?(permission_action.action)
