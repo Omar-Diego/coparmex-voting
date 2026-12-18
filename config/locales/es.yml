@@ -24,7 +24,13 @@ es:
       actions:
         confirm_delete_assembly: "¿Seguro que quieres eliminar este estado? Si cambias de opinión, puedes restaurarlo más tarde."
         new_assembly: Nuevo estado
+        new_assembly_user_role: Añadir administrador
+        user:
+          new: Nuevo administrador
         view_deleted_assemblies: Ver los estados eliminados
+      admin_terms:
+        show:
+          title: Términos y condiciones de uso para administradores
       assemblies:
         create:
           error: Se ha producido un error al crear un nuevo estado.
@@ -64,6 +70,7 @@ es:
           error: Se ha producido un error al actualizar un administrador para este estado.
           success: Administrador actualizado correctamente para este estado.
       menu:
+        admins: Administradores
         assemblies: Estados
         assemblies_submenu:
           assembly_admins: Administradores del estado
@@ -77,11 +84,39 @@ es:
           name: Estado
         assembly_user_role:
           name: Administrador del estado
+          roles:
+            admin: Administrador
+            collaborator: Colaborador
+            evaluator: Evaluador
+            moderator: Moderador
+        impersonation_log:
+          fields:
+            admin: Administrador
+        user:
+          fields:
+            roles:
+              admin: Administrador
+              user_manager: Administrador de participantes
       taxonomy_filters:
         space_filter_for:
           assemblies: Todos los estados
+      titles:
+        panel: Administrador
       tooltips:
         deleted_assemblies_info: "Un estado solo se puede eliminar si no está publicado ('Despublicado')."
+      users:
+        create:
+          error: Se ha producido un error al invitar a este administrador.
+        destroy:
+          error: Se ha producido un error al tratar de eliminar a este administrador.
+          success: El participante ya no es administrador.
+        index:
+          title: Administradores
+        new:
+          title: Invitar nuevo administrador
+      users_statistics:
+        users_count:
+          admins: Administradores
     admin_log:
       assembly:
         create: "%{user_name} creó el estado %{resource_name}"

@@ -98,6 +98,29 @@ class Phase2StateModelTest < ActiveSupport::TestCase
     assert admin_allowed?(@org_admin, :index, :newsletter)
   end
 
+  test "Assembly Admin cannot access attachments, moderations, or members tabs" do
+    @assembly.update!(has_members: true)
+
+    [:attachment, :attachment_collection, :moderation, :space_member].each do |subject|
+      assert_not assembly_allowed?(@state_admin, :read, subject),
+                 "Expected Assembly Admin to be denied :read on :#{subject}"
+      assert assembly_allowed?(@org_admin, :read, subject),
+             "Expected Organization Admin to be allowed :read on :#{subject}"
+    end
+
+    assert assembly_allowed?(@state_admin, :create, :editor_image)
+  end
+
+  test "Spanish locale uses Administrador instead of Administradora" do
+    I18n.with_locale(:es) do
+      assert_equal "Administrador", I18n.t("decidim.admin.titles.panel")
+      assert_equal "Administrador", I18n.t("decidim.admin.models.assembly_user_role.roles.admin")
+      assert_equal "Añadir administrador", I18n.t("decidim.admin.actions.new_assembly_user_role")
+      assert_equal "Administradores", I18n.t("decidim.admin.menu.admins")
+      assert_equal "Administrador", I18n.t("decidim.admin.models.user.fields.roles.admin")
+    end
+  end
+
   test "AssembliesController collection only lists assigned states for Assembly Admin" do
     other_assembly = Decidim::Assembly.create!(
       organization: @organization,
