@@ -2,3 +2,226 @@ es:
   locale:
     name: "Español"
     name_with_error: "Español (¡error!)"
+  activemodel:
+    attributes:
+      assembly:
+        assembly_type: Tipo de estado
+        assembly_type_other: Otro tipo de estado
+        parent_id: Estado padre
+  activerecord:
+    models:
+      decidim/assembly:
+        one: Estado
+        other: Estados
+      decidim/assembly_member:
+        one: Miembro del estado
+        other: Miembros del estado
+      decidim/assembly_user_role:
+        one: Rol de participante del estado
+        other: Roles de participante del estado
+  decidim:
+    admin:
+      actions:
+        confirm_delete_assembly: "¿Seguro que quieres eliminar este estado? Si cambias de opinión, puedes restaurarlo más tarde."
+        new_assembly: Nuevo estado
+        view_deleted_assemblies: Ver los estados eliminados
+      assemblies:
+        create:
+          error: Se ha producido un error al crear un nuevo estado.
+          success: Estado creado con éxito. Ahora puedes añadir componentes y configurarlos.
+        index:
+          access_modes:
+            open: Abierto
+            restricted: Restringido
+            transparent: Transparente
+          published: Publicado
+          unpublished: Despublicado
+        update:
+          error: Se ha producido un error al actualizar este estado.
+          success: El estado se ha actualizado correctamente.
+      assemblies_duplicates:
+        create:
+          error: Se ha producido un error al duplicar este estado.
+          success: El estado se ha duplicado correctamente.
+      assembly_imports:
+        create:
+          error: Ha habido un problema importando este estado.
+          success: Estado importado con éxito.
+      assembly_publications:
+        create:
+          error: Se ha producido un error al publicar este estado.
+          success: Estado publicado correctamente.
+        destroy:
+          error: Se ha producido un error al despublicar este estado.
+          success: Estado despublicado correctamente.
+      assembly_user_roles:
+        create:
+          error: Se ha producido un error al añadir un administrador para este estado.
+          success: Administrador añadido correctamente a este estado.
+        destroy:
+          success: Administrador eliminado correctamente de este estado.
+        update:
+          error: Se ha producido un error al actualizar un administrador para este estado.
+          success: Administrador actualizado correctamente para este estado.
+      menu:
+        assemblies: Estados
+        assemblies_submenu:
+          assembly_admins: Administradores del estado
+          info: Acerca de este estado
+          see_assembly: Ver el estado
+      models:
+        assembly:
+          fields:
+            promoted: Destacado
+            published: Publicado
+          name: Estado
+        assembly_user_role:
+          name: Administrador del estado
+      taxonomy_filters:
+        space_filter_for:
+          assemblies: Todos los estados
+      tooltips:
+        deleted_assemblies_info: "Un estado solo se puede eliminar si no está publicado ('Despublicado')."
+    admin_log:
+      assembly:
+        create: "%{user_name} creó el estado %{resource_name}"
+        duplicate: "%{user_name} ha duplicado el estado %{resource_name}"
+        export: "%{user_name} ha exportado el estado %{resource_name}"
+        import: "%{user_name} ha importado el estado %{resource_name}"
+        publish: "%{user_name} publicó el estado %{resource_name}"
+        publish_all_members: "%{user_name} publicó todos los miembros del estado %{resource_name}"
+        restore: "%{user_name} ha restaurado el estado %{resource_name}"
+        soft_delete: "%{user_name} ha movido a la papelera el estado %{resource_name}"
+        unpublish: "%{user_name} despublicó el estado %{resource_name}"
+        unpublish_all_members: "%{user_name} despublicó a todos los miembros del estado %{resource_name}"
+        update: "%{user_name} actualizó el estado %{resource_name}"
+      assembly_member:
+        create: "%{user_name} creó el miembro %{resource_name} en el estado %{space_name}"
+        delete: "%{user_name} eliminó %{resource_name} del estado %{space_name}"
+        update: "%{user_name} actualizó el miembro %{resource_name} del estado %{space_name}"
+      assembly_setting:
+        update: "%{user_name} ha actualizado la configuración de los estados"
+      assembly_type:
+        create: "%{user_name} creó el tipo de estado %{resource_name}"
+        delete: "%{user_name} eliminó el tipo de estado %{resource_name}"
+        publish: "%{user_name} publicó el tipo de estado %{resource_name}"
+        unpublish: "%{user_name} despublicó el tipo de estado %{resource_name}"
+        update: "%{user_name} actualizó el tipo de estado %{resource_name}"
+      assembly_user_role:
+        create: "%{user_name} invitó a %{resource_name} al estado %{space_name}"
+        delete: "%{user_name} eliminó al participante %{resource_name} del estado %{space_name}"
+        update: "%{user_name} cambió el rol de %{resource_name} en el estado %{space_name}"
+    assemblies:
+      admin:
+        assemblies:
+          edit:
+            title: Acerca de este estado
+          form:
+            access:
+              options:
+                open: Cualquiera puede ver y participar en el estado.
+                restricted: Solo miembros y administradores pueden ver y participar. No aparecerá en la búsqueda general, API, ni en los archivos de datos abiertos.
+                transparent: Cualquiera puede ver el estado, pero solo miembros y administradores pueden participar.
+            duration_help: Si la duración de este estado es limitada, selecciona la fecha de finalización. De lo contrario, aparecerá como indefinida.
+            included_at_help: Selecciona la fecha en la que se añadió este estado a la plataforma. No necesariamente tiene que ser la misma que la fecha de creación.
+            select_parent_assembly: Selecciona un estado padre
+            slug_help_html: "Los textos cortos de URL se utilizan para generar las URL que apuntan a este estado. Solo acepta letras, números y guiones, y debe comenzar con una letra. Ejemplo: %{url}"
+          index:
+            title: Estados
+          manage_trash:
+            title: Estados eliminados
+          new:
+            title: Nuevo estado
+        assembly_duplicates:
+          form:
+            slug_help_html: "Los textos cortos de URL se utilizan para generar las URL que apuntan a este estado. Solo acepta letras, números y guiones, y debe comenzar con una letra. Ejemplo: %{url}"
+          new:
+            title: Duplicar estado
+        assembly_imports:
+          form:
+            slug_help_html: "Los textos cortos de URL se utilizan para generar las URL que apuntan a este estado. Solo acepta letras, números y guiones, y debe comenzar con una letra. Ejemplo: %{url}"
+          new:
+            title: Importar estado
+        assembly_user_roles:
+          edit:
+            title: Actualizar administrador del estado
+          index:
+            title: Administradores del estado
+          new:
+            title: Nuevo administrador del estado
+        new_import:
+          help_html: Esta función de importación te permite crear un nuevo estado a partir de un archivo JSON exportado. Puedes exportar un estado desde otra organización o desde esta misma organización. El estado importado incluirá sus ajustes, componentes y archivos adjuntos (si se seleccionan).
+      assemblies:
+        description:
+          data: Datos del estado
+          title: Acerca de este estado
+        filters:
+          names:
+            all: Todos
+        show:
+          title: Acerca de este estado
+      content_blocks:
+        children_assemblies:
+          name: Estados
+        highlighted_assemblies:
+          name: Estados destacados
+        related_assemblies:
+          name: Estados relacionados
+      index:
+        title: Estados
+      last_activity:
+        new_assembly: "Nuevo estado:"
+      pages:
+        home:
+          highlighted_assemblies:
+            active_spaces: Estados activos
+            see_all_spaces: Ver todos los estados
+      show:
+        social_networks_title: Visita el estado en
+    download_your_data:
+      show:
+        assemblies: Exportar los estados
+    events:
+      assemblies:
+        create_assembly_member:
+          email_intro: Un administrador del estado <a href="%{resource_url}">%{resource_name}</a> te ha añadido como uno de sus miembros.
+          email_outro: Recibes esta notificación porque te han invitado a un estado. ¡Entra en <a href="%{resource_url}">la página del estado</a> para participar!
+          email_subject: "¡Te han invitado a ser miembro del estado %{resource_name}!"
+          notification_title: Te han registrado como miembro del estado <a href="%{resource_path}">%{resource_name}</a>. ¡Entra en <a href="%{resource_path}">la página del estado</a> para participar!
+      assembly:
+        role_assigned:
+          email_intro: Te han asignado el rol de %{role} en el estado "%{resource_title}".
+          email_outro: Recibes esta notificación porque se te ha asignado el rol de %{role} en el estado "%{resource_title}".
+          email_subject: Se te ha asignado el rol de %{role} en "%{resource_title}".
+          notification_title: Se te ha asignado el rol de %{role} en el estado <a href="%{resource_url}">%{resource_title}</a>.
+    help:
+      participatory_spaces:
+        assemblies:
+          contextual: "<p>Cada <strong>estado</strong> representa una cámara o sede estatal con sus propias votaciones y espacios de participación.</p><p>Selecciona tu estado para consultar y participar en las votaciones activas de tu localidad.</p>\n"
+          page: "<p>Cada <strong>estado</strong> representa una cámara o sede estatal con sus propias votaciones y espacios de participación.</p><p>Selecciona tu estado para consultar y participar en las votaciones activas de tu localidad.</p>\n"
+          title: "¿Qué son los estados?"
+    log:
+      value_types:
+        assembly_presenter:
+          not_found: "No se encontró el estado en la base de datos (ID: %{id})"
+    menu:
+      assemblies: Estados
+    participatory_processes:
+      show:
+        related_assemblies: Estados relacionados
+    statistics:
+      assemblies_count: Estados
+      assemblies_count_tooltip: El número de estados públicos activos en la plataforma.
+  layouts:
+    decidim:
+      assemblies:
+        index:
+          promoted_assemblies: Estados destacados
+        metadata:
+          children_item:
+            one: "%{count} estado"
+            other: "%{count} estados"
+        order_by_assemblies:
+          assemblies:
+            one: "%{count} estado"
+            other: "%{count} estados"
