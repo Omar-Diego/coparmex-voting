@@ -1,31 +1,68 @@
-# Files in the config/locales directory are used for internationalization and
-# are automatically loaded by Rails. If you want to use locales other than
-# English, add the necessary files in this directory.
-#
-# To use the locales, use `I18n.t`:
-#
-#     I18n.t "hello"
-#
-# In views, this is aliased to just `t`:
-#
-#     <%= t("hello") %>
-#
-# To use a different locale, set it with `I18n.locale`:
-#
-#     I18n.locale = :es
-#
-# This would use the information in config/locales/es.yml.
-#
-# To learn more about the API, please read the Rails Internationalization guide
-# at https://guides.rubyonrails.org/i18n.html.
-#
-# Be aware that YAML interprets the following case-insensitive strings as
-# booleans: `true`, `false`, `on`, `off`, `yes`, `no`. Therefore, these strings
-# must be quoted to be interpreted as strings. For example:
-#
-#     en:
-#       "yes": yup
-#       enabled: "ON"
-
 en:
-  hello: "Hello world"
+  decidim:
+    assemblies:
+      pages:
+        home:
+          highlighted_assemblies:
+            active_spaces: Choose your state
+            see_all_spaces: View all states
+    content_blocks:
+      coparmex_help_faq:
+        name: "COPARMEX · Frequently asked questions"
+      coparmex_institutional_trust:
+        name: "COPARMEX · Institutional backing"
+      coparmex_voting_process:
+        name: "COPARMEX · How to vote"
+    coparmex:
+      home:
+        help_faq:
+          a1: "Members whose email address is included in the authorized CSV voter census uploaded by their local Business Center."
+          a2: "Yes. The portal verifies eligibility against the census to guarantee one vote per authorized member without exposing individual choices."
+          a3: "States join progressively as each Business Center activates its space. Contact your local center if your state is not listed yet."
+          a4: "Confirm you are using the email registered with your Business Center, or contact your state administrator before voting closes."
+          cta_help: Open help center
+          lead: "Direct answers on voter census verification, ballot confidentiality, and state onboarding."
+          q1: "Who can vote in a state election?"
+          q2: "Is my vote confidential?"
+          q3: "Why is my state not listed yet?"
+          q4: "What if my email is not found in the census?"
+          title: Frequently asked questions
+        institutional_trust:
+          lead: "Founded in 1929, COPARMEX is an independent, non-partisan Mexican employers' confederation. This portal gives every Business Center a dedicated channel for verified online elections."
+          pillar_1_text: "Each Business Center manages its own CSV voter census per election without mixing rolls across states."
+          pillar_1_title: State-verified voter census
+          pillar_2_text: "Email verification enforces a single ballot per authorized member and prevents duplicate votes."
+          pillar_2_title: One vote per authorized member
+          pillar_3_text: "Every state operates its own space with only the elections and modules enabled for that chamber."
+          pillar_3_title: Autonomous state spaces
+          reach: "Its national network represents more than 36,000 companies across over 70 Business Centers in Mexico, accounting for roughly 30% of national GDP and 4.8 million formal jobs."
+          title: Institutional backing of COPARMEX
+        voting_process:
+          image_alt: "Historic center street in Santiago de Querétaro"
+          lead: "Take part in your Business Center elections in three clear steps from any device."
+          step_1_text: "Open your state space in the directory to review active elections and consultations."
+          step_1_title: "1. Choose your Business Center"
+          step_2_text: "Verify the email address registered in your election's authorized voter census."
+          step_2_title: "2. Verify your census email"
+          step_3_text: "Submit your confidential ballot during the official voting window."
+          step_3_title: "3. Cast your online vote"
+          title: How to participate in an election
+    pages:
+      home:
+        footer_sub_hero:
+          footer_sub_hero_headline: "Welcome to %{organization}."
+        hero:
+          participate: Choose my state
+          participate_title: Choose your state to view and vote in elections
+          welcome: "%{organization}"
+    system:
+      titles:
+        coparmex_login_title: "COPARMEX · System login"
+        coparmex_page_title: "COPARMEX · System"
+        coparmex_panel: "System administration"
+  layouts:
+    decidim:
+      footer:
+        coparmex_rights: Mexican Employers' Confederation.
+        decidim_title: COPARMEX
+        source_code_agpl: Source code (AGPLv3)

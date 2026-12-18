@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="<%= I18n.locale %>">
+  <head>
+    <title><%= t("decidim.system.titles.coparmex_login_title") %></title>
+    <%= render partial: "layouts/decidim/system/header" %>
+  </head>
+
+  <body class="text-black text-md form-defaults bg-background h-screen w-screen grid place-items-center">
+    <%= render layout: "layouts/decidim/shared/layout_center" do %>
+      <div class="space-y-4 my-10">
+        <%= image_pack_tag "media/images/logo.png", alt: "COPARMEX", class: "coparmex-system-login-logo" %>
+        <h1 class="h2 decorator"><%= t("decidim.system.titles.coparmex_panel") %></h1>
+      </div>
+
+      <%= render "decidim/system/shared/notices" %>
+
+      <%= yield %>
+    <% end %>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+<section id="coparmex-help-faq" class="coparmex-band coparmex-band--white">
+  <div class="container coparmex-band__inner">
+    <div class="coparmex-faq">
+      <div class="coparmex-faq__intro">
+        <h2 class="coparmex-section__title">
+          <%= t("decidim.coparmex.home.help_faq.title") %>
+        </h2>
+        <p class="coparmex-section__lead">
+          <%= t("decidim.coparmex.home.help_faq.lead") %>
+        </p>
+
+        <div class="coparmex-faq__actions">
+          <%= link_to help_path, class: "button button__lg button__transparent-secondary" do %>
+            <span><%= t("decidim.coparmex.home.help_faq.cta_help") %></span>
+            <%= icon "arrow-right-line", class: "fill-current" %>
+          <% end %>
+        </div>
+      </div>
+
+      <div class="coparmex-faq__list">
+        <% (1..4).each do |idx| %>
+          <details class="coparmex-faq__item" name="coparmex-faq" <%= "open" if idx == 1 %>>
+            <summary class="coparmex-faq__question">
+              <span><%= t("decidim.coparmex.home.help_faq.q#{idx}") %></span>
+              <span class="coparmex-faq__toggle" aria-hidden="true"></span>
+            </summary>
+            <p class="coparmex-faq__answer"><%= t("decidim.coparmex.home.help_faq.a#{idx}") %></p>
+          </details>
+        <% end %>
+      </div>
+    </div>
+  </div>
+</section>

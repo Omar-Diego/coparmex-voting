@@ -1,0 +1,101 @@
+// COPARMEX visual identity for Decidim Admin (/admin — Org Admin & State Admin).
+// Replaces Decidim's default red/yellow/slate admin chrome with official COPARMEX blues
+// and ensures the organization logo is crisp white on the dark navy sidebar.
+
+:root {
+  --primary: #232D69;
+  --primary-rgb: 35 45 105;
+  --secondary: #3251A3;
+  --secondary-rgb: 50 81 163;
+  --tertiary: #3370B7;
+  --tertiary-rgb: 51 112 183;
+}
+
+// Sidebar navigation in deep COPARMEX navy
+.layout-nav {
+  background-color: #232D69;
+}
+
+.layout-wrapper .layout-nav {
+  .main-nav {
+    background-color: #232D69;
+  }
+
+  .main-nav__modules {
+    border-color: rgba(255, 255, 255, 0.14);
+  }
+}
+
+.main-nav ul {
+  a:hover,
+  .is-active a {
+    background-color: #171F4A;
+  }
+
+  svg {
+    fill: rgba(255, 255, 255, 0.82);
+  }
+}
+
+// Render the dark navy COPARMEX logo crisp white on the dark navy sidebar
+.logo {
+  background-color: #171F4A;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 1.25rem 0.75rem;
+  min-height: 5rem;
+
+  @media (min-width: 768px) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  img {
+    max-width: 100%;
+    max-height: 1.75rem;
+    width: auto;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+  }
+}
+
+// Top title bar in COPARMEX cerulean with WCAG AA white text/icons
+.title-bar {
+  background-color: #3370B7;
+  color: #FFFFFF;
+
+  .menu-trigger svg {
+    fill: #FFFFFF;
+  }
+}
+
+.main .title-bar .dropdown__trigger {
+  color: #FFFFFF;
+
+  svg {
+    fill: #FFFFFF;
+  }
+}
+
+.tool-bar .button__site {
+  color: #FFFFFF;
+  background-color: rgba(255, 255, 255, 0.18);
+
+  &:hover {
+    background-color: rgba(23, 31, 74, 0.45);
+  }
+
+  svg {
+    fill: #FFFFFF;
+  }
+}
+
+// Breadcrumb bar in COPARMEX midnight navy
+.process-title {
+  background-color: #171F4A;
+}
+
+// Dropdown menu items inside title-bar keep dark text on white popover
+.title-bar .dropdown__button {
+  color: #232D69;
+}

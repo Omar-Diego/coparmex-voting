@@ -1,0 +1,36 @@
+<section id="coparmex-voting-process" class="coparmex-band coparmex-band--alabaster">
+  <div class="container coparmex-band__inner">
+    <div class="coparmex-split">
+      <div class="coparmex-split__content">
+        <h2 class="coparmex-section__title">
+          <%= t("decidim.coparmex.home.voting_process.title") %>
+        </h2>
+        <p class="coparmex-section__lead">
+          <%= t("decidim.coparmex.home.voting_process.lead") %>
+        </p>
+
+        <ol class="coparmex-steps">
+          <li class="coparmex-steps__item">
+            <h3 class="coparmex-steps__title"><%= t("decidim.coparmex.home.voting_process.step_1_title") %></h3>
+            <p class="coparmex-steps__text"><%= t("decidim.coparmex.home.voting_process.step_1_text") %></p>
+          </li>
+          <li class="coparmex-steps__item">
+            <h3 class="coparmex-steps__title"><%= t("decidim.coparmex.home.voting_process.step_2_title") %></h3>
+            <p class="coparmex-steps__text"><%= t("decidim.coparmex.home.voting_process.step_2_text") %></p>
+          </li>
+          <li class="coparmex-steps__item">
+            <h3 class="coparmex-steps__title"><%= t("decidim.coparmex.home.voting_process.step_3_title") %></h3>
+            <p class="coparmex-steps__text"><%= t("decidim.coparmex.home.voting_process.step_3_text") %></p>
+          </li>
+        </ol>
+      </div>
+
+      <div class="coparmex-split__media">
+        <%= image_pack_tag "media/images/queretaro-centro-historico.jpg",
+                           alt: t("decidim.coparmex.home.voting_process.image_alt"),
+                           loading: "lazy",
+                           class: "coparmex-split__photo" %>
+      </div>
+    </div>
+  </div>
+</section>
