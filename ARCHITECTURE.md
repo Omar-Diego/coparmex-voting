@@ -19,11 +19,9 @@ Reemplazar Slido por una plataforma propia (sin costo de licencias) basada en **
 
 ### Fase 2 — Recorte a Elecciones y Modelo por Estado (después de validar Fase 1)
 1. **Ocultar módulos no usados a usuarios finales y admins estatales:**
-   - Reemplazar el meta-gem `gem "decidim"` en `Gemfile` por únicamente los gems requeridos:
-     - `decidim-core`, `decidim-admin`, `decidim-system`, `decidim-api`, `decidim-forms`, `decidim-verifications`
-     - `decidim-assemblies` (espacio para los Estados)
-     - `decidim-elections` (votaciones nativas con censo CSV/usuarios)
-   - Reactivar cualquier módulo a futuro (ej. `decidim-debates`) = agregar su línea al `Gemfile`, instalar gem y correr migraciones.
+   - Mantener `gem "decidim", "0.32.3"` y `gem "decidim-elections", "0.32.3"` en `Gemfile` (en `0.32.3`, `decidim-core`, `decidim-assemblies` y `decidim-dev` acoplan constantes y traducciones de `decidim-participatory_processes` y `decidim-comments`).
+   - Ocultar **Procesos participativos** mediante la **Menu API oficial de Decidim** (`Decidim.menu ... { |menu| menu.remove_item :participatory_processes }`) en `config/initializers/decidim_menus.rb`.
+   - Mantener `Decidim.component_registry` intacto para no romper registros existentes y permitir que el Propietario active módulos por estado (ej. `Debates`) sin tocar código; los usuarios finales y `Assembly Admin` solo ven los componentes activados en su estado.
 2. **Etiquetas "Asambleas" → "Estados":**
    - Sobrescribir textos en `config/locales/es.yml` sin modificar el núcleo de Decidim.
 3. **Altas bajo demanda por estado:**
