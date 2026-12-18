@@ -17,7 +17,7 @@ Reemplazar Slido por una plataforma propia (sin costo de licencias) basada en **
 - App estándar de Decidim `0.32.3` con `decidim-elections` habilitado.
 - Levantada localmente para verificar flujo completo (organización, `/system`, `/admin`, creación de espacios y votaciones con censo CSV).
 
-### Fase 2 — Recorte a Elecciones y Modelo por Estado (IMPLEMENTADA)
+### Fase 2 — Recorte a Elecciones y Modelo por Estado (COMPLETADA)
 1. **Ocultar módulos no usados a usuarios finales y admins estatales:**
    - Mantener `gem "decidim", "0.32.3"` y `gem "decidim-elections", "0.32.3"` en `Gemfile` (en `0.32.3`, `decidim-core`, `decidim-assemblies` y `decidim-dev` acoplan constantes y traducciones de `decidim-participatory_processes` y `decidim-comments`).
    - Ocultar **Procesos participativos** mediante la **Menu API oficial de Decidim** (`Decidim.menu ... { |menu| menu.remove_item :participatory_processes }`) en `config/initializers/decidim_menus.rb`.
