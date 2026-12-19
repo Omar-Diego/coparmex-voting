@@ -1,0 +1,1240 @@
+# Official catalog of the 32 federal entities of Mexico for the COPARMEX Voting Portal.
+# Querétaro preserves slug "qro" for backward compatibility with existing URLs and elections.
+
+- slug: aguascalientes
+  image: states/aguascalientes.jpg
+  title:
+    es: Aguascalientes
+    en: Aguascalientes
+  subtitle:
+    es: Centro Empresarial de Aguascalientes · COPARMEX
+    en: Aguascalientes Business Center · COPARMEX
+  short_description:
+    es: "<p>Centro Empresarial de Aguascalientes perteneciente a la Federación Bajío de COPARMEX. Consulta y participa en las votaciones activas de tu entidad.</p>"
+    en: "<p>Aguascalientes Business Center within COPARMEX's Bajío Federation. View and participate in active elections in your state.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Aguascalientes</strong> (Centro Empresarial de Aguascalientes) forma parte de la Federación Bajío de la Confederación Patronal de la República Mexicana, sindicato patronal independiente, apartidista y de afiliación voluntaria fundado en 1929.</p>
+      <p>Representa y acompaña a empresas socias y MiPymes de sectores clave del estado como manufactura automotriz, logística, comercio, agroindustria y servicios, promoviendo la competitividad, la formalidad laboral, la capacitación ejecutiva y la vinculación de Empresarios Jóvenes.</p>
+      <p><strong>Sede principal:</strong> Aguascalientes, Ags. · <strong>Sitio oficial:</strong> <a href="https://www.coparmexags.org/" target="_blank" rel="noopener noreferrer">coparmexags.org</a></p>
+    en: >-
+      <p><strong>COPARMEX Aguascalientes</strong> is part of the Bajío Federation of the Mexican Employers' Confederation, representing local businesses and SMEs across manufacturing, trade, logistics, and services.</p>
+      <p><strong>Headquarters:</strong> Aguascalientes, Ags. · <strong>Official site:</strong> <a href="https://www.coparmexags.org/" target="_blank" rel="noopener noreferrer">coparmexags.org</a></p>
+  developer_group:
+    es: Centro Empresarial de Aguascalientes · COPARMEX
+    en: Aguascalientes Business Center · COPARMEX
+  local_area:
+    es: Aguascalientes, Ags.
+    en: Aguascalientes, Ags.
+  meta_scope:
+    es: Estado de Aguascalientes · Federación Bajío
+    en: State of Aguascalientes · Bajío Federation
+  purpose_of_action:
+    es: "<p>Brindar a los socios de COPARMEX Aguascalientes un canal seguro y transparente para votar en procesos internos, renovaciones de consejo y consultas empresariales estatales.</p>"
+    en: "<p>Provide COPARMEX Aguascalientes members with a secure, transparent channel for internal votes, board elections, and business consultations.</p>"
+  internal_organisation:
+    es: "<p>Consejo Directivo, Presidencia estatal, Comisiones de Trabajo y capítulo de Empresarios Jóvenes articulados dentro de la Federación Bajío.</p>"
+    en: "<p>Board of Directors, State Presidency, Work Commissions, and Young Entrepreneurs chapter within the Bajío Federation.</p>"
+  composition:
+    es: "<p>Empresas micro, pequeñas, medianas y grandes afiliadas voluntariamente al Centro Empresarial de Aguascalientes.</p>"
+    en: "<p>Micro, small, medium, and large enterprises voluntarily affiliated with the Aguascalientes Business Center.</p>"
+
+- slug: baja-california
+  image: states/baja-california.jpg
+  title:
+    es: Baja California
+    en: Baja California
+  subtitle:
+    es: Centros Empresariales de Baja California · COPARMEX
+    en: Baja California Business Centers · COPARMEX
+  short_description:
+    es: "<p>Red estatal integrada por los Centros Empresariales de Mexicali, Tijuana y Ensenada. Participa en las votaciones vigentes de Baja California.</p>"
+    en: "<p>State network comprising the Mexicali, Tijuana, and Ensenada Business Centers. Participate in active elections across Baja California.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Baja California</strong> agrupa a los Centros Empresariales de <strong>Mexicali</strong>, <strong>Tijuana</strong> y <strong>Ensenada</strong> dentro de la Federación Baja California de la Confederación Patronal de la República Mexicana.</p>
+      <p>Impulsa el desarrollo económico fronterizo, la industria de exportación, el comercio binacional, la seguridad jurídica y la competitividad regional de miles de empresas y empleadores del noroeste del país.</p>
+      <p><strong>Sedes principales:</strong> Tijuana, Mexicali y Ensenada, B.C. · <strong>Sitios oficiales:</strong> <a href="https://coparmextijuana.org/" target="_blank" rel="noopener noreferrer">coparmextijuana.org</a> · <a href="https://coparmex.com/" target="_blank" rel="noopener noreferrer">coparmex.com</a> · <a href="https://coparmexensenada.com/" target="_blank" rel="noopener noreferrer">coparmexensenada.com</a></p>
+    en: >-
+      <p><strong>COPARMEX Baja California</strong> unites the Mexicali, Tijuana, and Ensenada Business Centers within the Baja California Federation, supporting cross-border trade, export industry, and regional competitiveness.</p>
+      <p><strong>Locations:</strong> Tijuana, Mexicali, and Ensenada, B.C. · <strong>Official sites:</strong> <a href="https://coparmextijuana.org/" target="_blank" rel="noopener noreferrer">coparmextijuana.org</a> · <a href="https://coparmex.com/" target="_blank" rel="noopener noreferrer">coparmex.com</a></p>
+  developer_group:
+    es: Federación Baja California (Tijuana, Mexicali y Ensenada) · COPARMEX
+    en: Baja California Federation (Tijuana, Mexicali & Ensenada) · COPARMEX
+  local_area:
+    es: Tijuana, Mexicali y Ensenada, B.C.
+    en: Tijuana, Mexicali, and Ensenada, B.C.
+  meta_scope:
+    es: Estado de Baja California · Federación Baja California
+    en: State of Baja California · Baja California Federation
+  purpose_of_action:
+    es: "<p>Centralizar las votaciones electrónicas y consultas institucionales para las empresas socias de los Centros Empresariales de Baja California.</p>"
+    en: "<p>Centralize electronic elections and institutional consultations for member companies across Baja California.</p>"
+  internal_organisation:
+    es: "<p>Federación estatal integrada por los Centros Empresariales autónomos de Tijuana, Mexicali y Ensenada y sus comisiones técnicas.</p>"
+    en: "<p>State federation composed of the Tijuana, Mexicali, and Ensenada Business Centers and their technical commissions.</p>"
+  composition:
+    es: "<p>Empresas industriales, exportadoras, comerciales y de servicios afiliadas en toda la entidad.</p>"
+    en: "<p>Industrial, export, commercial, and service companies affiliated across the state.</p>"
+
+- slug: baja-california-sur
+  image: states/baja-california-sur.jpg
+  title:
+    es: Baja California Sur
+    en: Baja California Sur
+  subtitle:
+    es: Centro Empresarial de Baja California Sur · COPARMEX
+    en: Baja California Sur Business Center · COPARMEX
+  short_description:
+    es: "<p>Centro Empresarial de Baja California Sur con presencia en La Paz y Los Cabos. Consulta las elecciones y convocatorias activas de la entidad.</p>"
+    en: "<p>Baja California Sur Business Center serving La Paz and Los Cabos. View active elections and announcements for the state.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Baja California Sur</strong> representa al sector patronal sudcaliforniano dentro de la Federación Pacífico de la Confederación Patronal de la República Mexicana.</p>
+      <p>Articula a empresas del sector turístico, hospitalidad, comercio, servicios, construcción y desarrollo sostenible en La Paz, Los Cabos y los municipios del estado, fortaleciendo la representación empresarial y el diálogo con autoridades.</p>
+      <p><strong>Sede principal:</strong> La Paz, B.C.S. · <strong>Sitio oficial:</strong> <a href="https://coparmexbcs.org.mx/" target="_blank" rel="noopener noreferrer">coparmexbcs.org.mx</a></p>
+    en: >-
+      <p><strong>COPARMEX Baja California Sur</strong> represents employers across tourism, hospitality, commerce, and services in La Paz, Los Cabos, and throughout the state.</p>
+      <p><strong>Headquarters:</strong> La Paz, B.C.S. · <strong>Official site:</strong> <a href="https://coparmexbcs.org.mx/" target="_blank" rel="noopener noreferrer">coparmexbcs.org.mx</a></p>
+  developer_group:
+    es: Centro Empresarial de Baja California Sur · COPARMEX
+    en: Baja California Sur Business Center · COPARMEX
+  local_area:
+    es: La Paz y Los Cabos, B.C.S.
+    en: La Paz and Los Cabos, B.C.S.
+  meta_scope:
+    es: Estado de Baja California Sur · Federación Pacífico
+    en: State of Baja California Sur · Pacific Federation
+  purpose_of_action:
+    es: "<p>Facilitar procesos electorales internos y consultas estratégicas entre las empresas socias de Baja California Sur.</p>"
+    en: "<p>Enable internal elections and strategic consultations among Baja California Sur member companies.</p>"
+  internal_organisation:
+    es: "<p>Consejo Directivo estatal, delegaciones municipales y comisiones de trabajo vinculadas a la Federación Pacífico.</p>"
+    en: "<p>State Board of Directors, municipal delegations, and work commissions linked to the Pacific Federation.</p>"
+  composition:
+    es: "<p>Empresas y empleadores afiliados en los sectores turístico, comercial, pesquero y de servicios de la entidad.</p>"
+    en: "<p>Affiliated businesses and employers across tourism, commerce, fisheries, and services in the state.</p>"
+
+- slug: campeche
+  image: states/campeche.jpg
+  title:
+    es: Campeche
+    en: Campeche
+  subtitle:
+    es: Centro Empresarial de Campeche · COPARMEX
+    en: Campeche Business Center · COPARMEX
+  short_description:
+    es: "<p>Representación patronal de COPARMEX en San Francisco de Campeche y Ciudad del Carmen. Accede a las votaciones vigentes de tu estado.</p>"
+    en: "<p>COPARMEX employers' representation in San Francisco de Campeche and Ciudad del Carmen. Access active elections in your state.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Campeche</strong> integra a los empresarios de San Francisco de Campeche y la región energética y marítima de <strong>Ciudad del Carmen</strong> dentro de la Federación Sureste de la Confederación Patronal de la República Mexicana.</p>
+      <p>Promueve la diversificación productiva, el fortalecimiento de las MiPymes locales, el sector energético, el turismo patrimonial y el Estado de derecho en la entidad.</p>
+      <p><strong>Sedes principales:</strong> San Francisco de Campeche y Ciudad del Carmen, Camp. · <strong>Sitios oficiales:</strong> <a href="https://coparmexcarmen.org.mx/" target="_blank" rel="noopener noreferrer">coparmexcarmen.org.mx</a> · <a href="https://coparmex.org.mx/" target="_blank" rel="noopener noreferrer">coparmex.org.mx</a></p>
+    en: >-
+      <p><strong>COPARMEX Campeche</strong> brings together employers in San Francisco de Campeche and Ciudad del Carmen within the Southeast Federation, advancing SME growth, energy services, and heritage tourism.</p>
+      <p><strong>Locations:</strong> San Francisco de Campeche and Ciudad del Carmen, Camp. · <strong>Official sites:</strong> <a href="https://coparmexcarmen.org.mx/" target="_blank" rel="noopener noreferrer">coparmexcarmen.org.mx</a> · <a href="https://coparmex.org.mx/" target="_blank" rel="noopener noreferrer">coparmex.org.mx</a></p>
+  developer_group:
+    es: Centro Empresarial de Campeche y Ciudad del Carmen · COPARMEX
+    en: Campeche & Ciudad del Carmen Business Center · COPARMEX
+  local_area:
+    es: San Francisco de Campeche y Ciudad del Carmen, Camp.
+    en: San Francisco de Campeche and Ciudad del Carmen, Camp.
+  meta_scope:
+    es: Estado de Campeche · Federación Sureste
+    en: State of Campeche · Southeast Federation
+  purpose_of_action:
+    es: "<p>Garantizar la participación democrática de los socios de COPARMEX Campeche en votaciones y consultas institucionales.</p>"
+    en: "<p>Guarantee democratic participation of COPARMEX Campeche members in institutional votes and consultations.</p>"
+  internal_organisation:
+    es: "<p>Consejo Directivo estatal, representación en Ciudad del Carmen y comisiones de trabajo de la Federación Sureste.</p>"
+    en: "<p>State Board of Directors, Ciudad del Carmen delegation, and Southeast Federation work commissions.</p>"
+  composition:
+    es: "<p>Empresas proveedoras, comerciales, turísticas y de servicios afiliadas en Campeche.</p>"
+    en: "<p>Supplier, commercial, tourism, and service enterprises affiliated in Campeche.</p>"
+
+- slug: chiapas
+  image: states/chiapas.jpg
+  title:
+    es: Chiapas
+    en: Chiapas
+  subtitle:
+    es: Centros Empresariales de Chiapas · COPARMEX
+    en: Chiapas Business Centers · COPARMEX
+  short_description:
+    es: "<p>Red integrada por COPARMEX Chiapas (Tuxtla Gutiérrez) y Costa de Chiapas (Tapachula). Consulta las elecciones activas de tu centro.</p>"
+    en: "<p>Network comprising COPARMEX Chiapas (Tuxtla Gutiérrez) and Costa de Chiapas (Tapachula). View active elections for your center.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Chiapas</strong> opera a través de los Centros Empresariales de <strong>Chiapas</strong> (con sede en Tuxtla Gutiérrez) y <strong>Costa de Chiapas</strong> (Tapachula), formando parte de la Federación Sureste de la Confederación Patronal de la República Mexicana.</p>
+      <p>Impulsa el emprendimiento, la agroindustria, el comercio de la frontera sur, el turismo sostenible y la defensa de la libre empresa con responsabilidad social.</p>
+      <p><strong>Sedes principales:</strong> Tuxtla Gutiérrez y Tapachula, Chis. · <strong>Sitios oficiales:</strong> <a href="https://www.coparmexchiapas.mx/" target="_blank" rel="noopener noreferrer">coparmexchiapas.mx</a> · <a href="https://coparmexcchiapas.org.mx/" target="_blank" rel="noopener noreferrer">coparmexcchiapas.org.mx</a></p>
+    en: >-
+      <p><strong>COPARMEX Chiapas</strong> operates through the Chiapas (Tuxtla Gutiérrez) and Costa de Chiapas (Tapachula) Business Centers within the Southeast Federation, championing agribusiness, southern-border trade, and sustainable tourism.</p>
+      <p><strong>Locations:</strong> Tuxtla Gutiérrez and Tapachula, Chis. · <strong>Official sites:</strong> <a href="https://www.coparmexchiapas.mx/" target="_blank" rel="noopener noreferrer">coparmexchiapas.mx</a> · <a href="https://coparmexcchiapas.org.mx/" target="_blank" rel="noopener noreferrer">coparmexcchiapas.org.mx</a></p>
+  developer_group:
+    es: Centros Empresariales Chiapas y Costa de Chiapas · COPARMEX
+    en: Chiapas & Costa de Chiapas Business Centers · COPARMEX
+  local_area:
+    es: Tuxtla Gutiérrez y Tapachula, Chis.
+    en: Tuxtla Gutiérrez and Tapachula, Chis.
+  meta_scope:
+    es: Estado de Chiapas · Federación Sureste
+    en: State of Chiapas · Southeast Federation
+  purpose_of_action:
+    es: "<p>Habilitar votaciones verificadas para los socios empresariales de Tuxtla Gutiérrez, Tapachula y regiones de Chiapas.</p>"
+    en: "<p>Enable verified elections for member businesses in Tuxtla Gutiérrez, Tapachula, and regions of Chiapas.</p>"
+  internal_organisation:
+    es: "<p>Centros Empresariales de Chiapas y Costa de Chiapas coordinados bajo la Federación Sureste.</p>"
+    en: "<p>Chiapas and Costa de Chiapas Business Centers coordinated under the Southeast Federation.</p>"
+  composition:
+    es: "<p>Empresas agroindustriales, comerciales, turísticas y MiPymes afiliadas en el estado.</p>"
+    en: "<p>Agribusiness, commercial, tourism, and SME members affiliated in the state.</p>"
+
+- slug: chihuahua
+  image: states/chihuahua.jpg
+  title:
+    es: Chihuahua
+    en: Chihuahua
+  subtitle:
+    es: Centros Empresariales de Chihuahua · COPARMEX
+    en: Chihuahua Business Centers · COPARMEX
+  short_description:
+    es: "<p>Federación Chihuahua con seis Centros Empresariales en la entidad: Chihuahua, Juárez, Delicias, Cuauhtémoc, Parral y Nuevo Casas Grandes.</p>"
+    en: "<p>Chihuahua Federation with six Business Centers across the state: Chihuahua, Juárez, Delicias, Cuauhtémoc, Parral, and Nuevo Casas Grandes.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Chihuahua</strong> conforma la Federación Chihuahua de la Confederación Patronal de la República Mexicana, integrada por seis Centros Empresariales: <strong>Chihuahua</strong>, <strong>Ciudad Juárez</strong>, <strong>Ciudad Delicias</strong>, <strong>Cuauhtémoc</strong>, <strong>Hidalgo del Parral</strong> y <strong>Nuevo Casas Grandes</strong>.</p>
+      <p>Promueve el liderazgo empresarial, la manufactura avanzada, la agroindustria, la participación ciudadana y el fortalecimiento institucional en todo el estado grande.</p>
+      <p><strong>Sedes principales:</strong> Chihuahua, Ciudad Juárez, Delicias, Cuauhtémoc, Parral y Nuevo Casas Grandes, Chih. · <strong>Sitio oficial:</strong> <a href="https://www.coparmexchihuahua.org/" target="_blank" rel="noopener noreferrer">coparmexchihuahua.org</a></p>
+    en: >-
+      <p><strong>COPARMEX Chihuahua</strong> encompasses six Business Centers—Chihuahua, Ciudad Juárez, Delicias, Cuauhtémoc, Hidalgo del Parral, and Nuevo Casas Grandes—advancing manufacturing, agribusiness, and civic leadership.</p>
+      <p><strong>Locations:</strong> Chihuahua, Ciudad Juárez, Delicias, Cuauhtémoc, Parral, and Nuevo Casas Grandes, Chih. · <strong>Official site:</strong> <a href="https://www.coparmexchihuahua.org/" target="_blank" rel="noopener noreferrer">coparmexchihuahua.org</a></p>
+  developer_group:
+    es: Federación Chihuahua (6 Centros Empresariales) · COPARMEX
+    en: Chihuahua Federation (6 Business Centers) · COPARMEX
+  local_area:
+    es: Chihuahua y Ciudad Juárez, Chih.
+    en: Chihuahua and Ciudad Juárez, Chih.
+  meta_scope:
+    es: Estado de Chihuahua · Federación Chihuahua
+    en: State of Chihuahua · Chihuahua Federation
+  purpose_of_action:
+    es: "<p>Ofrecer un espacio institucional de votación y consulta para las empresas afiliadas en los seis Centros Empresariales de Chihuahua.</p>"
+    en: "<p>Provide an institutional voting and consultation space for companies affiliated across Chihuahua's six Business Centers.</p>"
+  internal_organisation:
+    es: "<p>Federación estatal con seis Centros Empresariales autónomos, Consejos Directivos y comisiones especializadas.</p>"
+    en: "<p>State federation with six autonomous Business Centers, Boards of Directors, and specialized commissions.</p>"
+  composition:
+    es: "<p>Empresas manufactureras, exportadoras, agroindustriales, comerciales y de servicios afiliadas en Chihuahua.</p>"
+    en: "<p>Manufacturing, export, agribusiness, commercial, and service enterprises affiliated in Chihuahua.</p>"
+
+- slug: ciudad-de-mexico
+  image: states/ciudad-de-mexico.jpg
+  title:
+    es: Ciudad de México
+    en: Mexico City
+  subtitle:
+    es: Centro Empresarial de la Ciudad de México · COPARMEX CDMX
+    en: Mexico City Business Center · COPARMEX CDMX
+  short_description:
+    es: "<p>COPARMEX Ciudad de México representa a miles de empresas y empleadores de la capital del país. Consulta y participa en las votaciones activas.</p>"
+    en: "<p>COPARMEX Mexico City represents thousands of enterprises and employers in the nation's capital. View and participate in active elections.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Ciudad de México</strong> (Centro Empresarial de la Ciudad de México) forma parte de la Federación Centro de la Confederación Patronal de la República Mexicana y constituye una de las representaciones patronales más influyentes del país.</p>
+      <p>Impulsa el desarrollo económico de la capital mediante comisiones técnicas, vinculación institucional con las 16 alcaldías, fomento a la innovación, la formalidad laboral y la defensa de la certeza jurídica para MiPymes y grandes corporativos.</p>
+      <p><strong>Sede principal:</strong> Ciudad de México (oficina nacional en Insurgentes Sur 950, Col. Del Valle, Benito Juárez) · <strong>Sitio oficial:</strong> <a href="https://coparmexcdmx.org/" target="_blank" rel="noopener noreferrer">coparmexcdmx.org</a></p>
+    en: >-
+      <p><strong>COPARMEX Mexico City</strong> belongs to the Central Federation of the Mexican Employers' Confederation, representing SMEs and major employers across all 16 boroughs of the nation's capital.</p>
+      <p><strong>Location:</strong> Mexico City · <strong>Official site:</strong> <a href="https://coparmexcdmx.org/" target="_blank" rel="noopener noreferrer">coparmexcdmx.org</a></p>
+  developer_group:
+    es: Centro Empresarial de la Ciudad de México · COPARMEX CDMX
+    en: Mexico City Business Center · COPARMEX CDMX
+  local_area:
+    es: Ciudad de México (16 alcaldías)
+    en: Mexico City (16 boroughs)
+  meta_scope:
+    es: Ciudad de México · Federación Centro
+    en: Mexico City · Central Federation
+  purpose_of_action:
+    es: "<p>Ejecutar procesos de votación electrónica y consultas empresariales con padrón verificado para las empresas socias de la Ciudad de México.</p>"
+    en: "<p>Run electronic voting processes and business consultations with verified rolls for Mexico City member companies.</p>"
+  internal_organisation:
+    es: "<p>Consejo Directivo, Comisiones de Trabajo, representaciones por alcaldía y grupos de Empresarios Jóvenes.</p>"
+    en: "<p>Board of Directors, Work Commissions, borough delegations, and Young Entrepreneurs chapters.</p>"
+  composition:
+    es: "<p>Empresas de servicios, finanzas, tecnología, comercio e industria afiliadas a COPARMEX CDMX.</p>"
+    en: "<p>Service, finance, technology, commercial, and industrial enterprises affiliated with COPARMEX CDMX.</p>"
+
+- slug: coahuila
+  image: states/coahuila.jpg
+  title:
+    es: Coahuila
+    en: Coahuila
+  subtitle:
+    es: Centros Empresariales Coahuila Sureste y Laguna · COPARMEX
+    en: Coahuila Sureste & Laguna Business Centers · COPARMEX
+  short_description:
+    es: "<p>Presencia estatal mediante COPARMEX Coahuila Sureste (Saltillo) y COPARMEX Laguna (Torreón). Participa en las votaciones vigentes.</p>"
+    en: "<p>State presence through COPARMEX Coahuila Sureste (Saltillo) and COPARMEX Laguna (Torreón). Participate in active elections.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Coahuila</strong> integra los Centros Empresariales de <strong>Coahuila Sureste</strong> (con sede en Saltillo) y <strong>Laguna</strong> (con sede en Torreón), pertenecientes a la Federación Norte de la Confederación Patronal de la República Mexicana.</p>
+      <p>Respalda a la industria automotriz, metalmecánica, agroalimentaria y de servicios de la entidad, promoviendo empleo formal, competitividad laboral y desarrollo regional equilibrado.</p>
+      <p><strong>Sedes principales:</strong> Saltillo y Torreón, Coah. · <strong>Sitios oficiales:</strong> <a href="https://coparmexcoahuila.org.mx/" target="_blank" rel="noopener noreferrer">coparmexcoahuila.org.mx</a> · <a href="https://www.coparmexlaguna.org.mx/" target="_blank" rel="noopener noreferrer">coparmexlaguna.org.mx</a></p>
+    en: >-
+      <p><strong>COPARMEX Coahuila</strong> brings together the Coahuila Sureste (Saltillo) and Laguna (Torreón) Business Centers within the Northern Federation, backing automotive, metalworking, agribusiness, and service sectors.</p>
+      <p><strong>Locations:</strong> Saltillo and Torreón, Coah. · <strong>Official sites:</strong> <a href="https://coparmexcoahuila.org.mx/" target="_blank" rel="noopener noreferrer">coparmexcoahuila.org.mx</a> · <a href="https://www.coparmexlaguna.org.mx/" target="_blank" rel="noopener noreferrer">coparmexlaguna.org.mx</a></p>
+  developer_group:
+    es: Centros Empresariales Coahuila Sureste y Laguna · COPARMEX
+    en: Coahuila Sureste & Laguna Business Centers · COPARMEX
+  local_area:
+    es: Saltillo y Torreón, Coah.
+    en: Saltillo and Torreón, Coah.
+  meta_scope:
+    es: Estado de Coahuila · Federación Norte
+    en: State of Coahuila · Northern Federation
+  purpose_of_action:
+    es: "<p>Canalizar las elecciones internas y consultas de opinión de las empresas socias de las regiones Sureste y Laguna de Coahuila.</p>"
+    en: "<p>Channel internal elections and consultations for member companies across Coahuila's Southeast and Laguna regions.</p>"
+  internal_organisation:
+    es: "<p>Centros Empresariales Coahuila Sureste y Laguna articulados dentro de la Federación Norte de COPARMEX.</p>"
+    en: "<p>Coahuila Sureste and Laguna Business Centers operating within COPARMEX's Northern Federation.</p>"
+  composition:
+    es: "<p>Empresas industriales, agroindustriales, comerciales y de servicios de Saltillo, Ramos Arizpe, Torreón y la entidad.</p>"
+    en: "<p>Industrial, agribusiness, commercial, and service businesses across Saltillo, Ramos Arizpe, Torreón, and the state.</p>"
+
+- slug: colima
+  image: states/colima.jpg
+  title:
+    es: Colima
+    en: Colima
+  subtitle:
+    es: Centros Empresariales de Colima y Manzanillo · COPARMEX
+    en: Colima & Manzanillo Business Centers · COPARMEX
+  short_description:
+    es: "<p>Centros Empresariales de Colima y Manzanillo dentro de la Federación Occidente. Consulta y participa en las elecciones activas.</p>"
+    en: "<p>Colima and Manzanillo Business Centers within the Western Federation. View and participate in active elections.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Colima</strong> agrupa a los Centros Empresariales de <strong>Colima</strong> y <strong>Manzanillo</strong> dentro de la Federación Occidente de la Confederación Patronal de la República Mexicana.</p>
+      <p>Acompaña a empresas del comercio exterior y logística portuaria, agroindustria, turismo y servicios, impulsando la productividad y la vinculación entre sociedad y sector productivo.</p>
+      <p><strong>Sedes principales:</strong> Colima y Manzanillo, Col. · <strong>Sitio oficial:</strong> <a href="https://coparmexcolima.org.mx/" target="_blank" rel="noopener noreferrer">coparmexcolima.org.mx</a></p>
+    en: >-
+      <p><strong>COPARMEX Colima</strong> unites the Colima and Manzanillo Business Centers within the Western Federation, serving port logistics, foreign trade, agribusiness, and tourism enterprises.</p>
+      <p><strong>Locations:</strong> Colima and Manzanillo, Col. · <strong>Official site:</strong> <a href="https://coparmexcolima.org.mx/" target="_blank" rel="noopener noreferrer">coparmexcolima.org.mx</a></p>
+  developer_group:
+    es: Centros Empresariales de Colima y Manzanillo · COPARMEX
+    en: Colima & Manzanillo Business Centers · COPARMEX
+  local_area:
+    es: Colima y Manzanillo, Col.
+    en: Colima and Manzanillo, Col.
+  meta_scope:
+    es: Estado de Colima · Federación Occidente
+    en: State of Colima · Western Federation
+  purpose_of_action:
+    es: "<p>Proporcionar un mecanismo confiable de votación en línea para los socios de COPARMEX en Colima y el puerto de Manzanillo.</p>"
+    en: "<p>Provide a reliable online voting mechanism for COPARMEX members in Colima and the port of Manzanillo.</p>"
+  internal_organisation:
+    es: "<p>Consejos Directivos de Colima y Manzanillo integrados a la Federación Occidente.</p>"
+    en: "<p>Colima and Manzanillo Boards of Directors integrated into the Western Federation.</p>"
+  composition:
+    es: "<p>Empresas logísticas, portuarias, agrícolas, comerciales y MiPymes del estado de Colima.</p>"
+    en: "<p>Logistics, port, agricultural, commercial, and SME enterprises in Colima.</p>"
+
+- slug: durango
+  image: states/durango.jpg
+  title:
+    es: Durango
+    en: Durango
+  subtitle:
+    es: Centro Empresarial de Durango · COPARMEX
+    en: Durango Business Center · COPARMEX
+  short_description:
+    es: "<p>Centro Empresarial de Durango perteneciente a la Federación Norte de COPARMEX. Consulta las votaciones y convocatorias estatales.</p>"
+    en: "<p>Durango Business Center within COPARMEX's Northern Federation. View active state elections and calls.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Durango</strong> (Centro Empresarial de Durango) forma parte de la Federación Norte de la Confederación Patronal de la República Mexicana.</p>
+      <p>Representa y respalda a las empresas duranguenses de los sectores forestal, minero, agropecuario, manufacturero, turístico y comercial, promoviendo la capacitación empresarial y el diálogo público constructivo.</p>
+      <p><strong>Sede principal:</strong> Victoria de Durango, Dgo. · <strong>Sitio oficial:</strong> <a href="https://www.coparmexdurango.com/" target="_blank" rel="noopener noreferrer">coparmexdurango.com</a></p>
+    en: >-
+      <p><strong>COPARMEX Durango</strong> belongs to the Northern Federation, supporting forestry, mining, agriculture, manufacturing, tourism, and retail businesses across the state.</p>
+      <p><strong>Headquarters:</strong> Victoria de Durango, Dgo. · <strong>Official site:</strong> <a href="https://www.coparmexdurango.com/" target="_blank" rel="noopener noreferrer">coparmexdurango.com</a></p>
+  developer_group:
+    es: Centro Empresarial de Durango · COPARMEX
+    en: Durango Business Center · COPARMEX
+  local_area:
+    es: Victoria de Durango, Dgo.
+    en: Victoria de Durango, Dgo.
+  meta_scope:
+    es: Estado de Durango · Federación Norte
+    en: State of Durango · Northern Federation
+  purpose_of_action:
+    es: "<p>Administrar las votaciones internas y consultas institucionales de las empresas afiliadas a COPARMEX Durango.</p>"
+    en: "<p>Manage internal elections and institutional consultations for companies affiliated with COPARMEX Durango.</p>"
+  internal_organisation:
+    es: "<p>Consejo Directivo estatal, Presidencia y comisiones de trabajo vinculadas a la Federación Norte.</p>"
+    en: "<p>State Board of Directors, Presidency, and work commissions within the Northern Federation.</p>"
+  composition:
+    es: "<p>Empresas socias, emprendedores y MiPymes de Durango.</p>"
+    en: "<p>Member enterprises, entrepreneurs, and SMEs in Durango.</p>"
+
+- slug: estado-de-mexico
+  image: states/estado-de-mexico.jpg
+  title:
+    es: Estado de México
+    en: State of Mexico
+  subtitle:
+    es: Centros Empresariales del Estado de México · COPARMEX
+    en: State of Mexico Business Centers · COPARMEX
+  short_description:
+    es: "<p>Integra COPARMEX Estado de México (Toluca), Metropolitano del Edomex y Estado de México Oriente. Participa en las elecciones vigentes.</p>"
+    en: "<p>Unites COPARMEX Estado de México (Toluca), Metropolitano del Edomex, and Estado de México Oriente. Participate in active elections.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Estado de México</strong> reúne tres Centros Empresariales estratégicos de la Federación Centro: <strong>Estado de México</strong> (Toluca y Valle de Toluca), <strong>Metropolitano del Estado de México</strong> (zona poniente y norte del Valle de México) y <strong>Estado de México Oriente</strong>.</p>
+      <p>Representa a uno de los polos industriales, logísticos y comerciales más grandes de México, impulsando la mejora regulatoria, la seguridad, la vinculación educativa y la competitividad de las MiPymes mexiquenses.</p>
+      <p><strong>Sedes principales:</strong> Toluca, Naucalpan/Tlalnepantla y Zona Oriente, Edo. Méx. · <strong>Sitios oficiales:</strong> <a href="https://www.coparmexedomex.org.mx/" target="_blank" rel="noopener noreferrer">coparmexedomex.org.mx</a> · <a href="https://coparmexmetropolitano.mx/" target="_blank" rel="noopener noreferrer">coparmexmetropolitano.mx</a> · <a href="https://www.coparmexoriente.org.mx/" target="_blank" rel="noopener noreferrer">coparmexoriente.org.mx</a></p>
+    en: >-
+      <p><strong>COPARMEX State of Mexico</strong> brings together three strategic Central Federation Business Centers—Estado de México (Toluca), Metropolitano del Edomex, and Estado de México Oriente—representing one of Mexico's largest industrial and commercial hubs.</p>
+      <p><strong>Locations:</strong> Toluca, Naucalpan/Tlalnepantla, and Eastern Metro, Edo. Méx. · <strong>Official sites:</strong> <a href="https://www.coparmexedomex.org.mx/" target="_blank" rel="noopener noreferrer">coparmexedomex.org.mx</a> · <a href="https://coparmexmetropolitano.mx/" target="_blank" rel="noopener noreferrer">coparmexmetropolitano.mx</a></p>
+  developer_group:
+    es: Centros Empresariales Edomex, Metropolitano y Oriente · COPARMEX
+    en: Edomex, Metropolitano & Oriente Business Centers · COPARMEX
+  local_area:
+    es: Toluca, Valle de México y Zona Oriente, Edo. Méx.
+    en: Toluca, Valley of Mexico, and Eastern Zone, Edo. Méx.
+  meta_scope:
+    es: Estado de México · Federación Centro
+    en: State of Mexico · Central Federation
+  purpose_of_action:
+    es: "<p>Habilitar elecciones transparentes y consultas sectoriales para las empresas socias en el Valle de Toluca y la Zona Metropolitana mexiquense.</p>"
+    en: "<p>Enable transparent elections and sector consultations for member companies across Toluca and the Metro area.</p>"
+  internal_organisation:
+    es: "<p>Tres Centros Empresariales autónomos integrados en la Federación Centro con consejos directivos y comisiones especializadas.</p>"
+    en: "<p>Three autonomous Business Centers within the Central Federation with boards and specialized commissions.</p>"
+  composition:
+    es: "<p>Industrias manufactureras, parques logísticos, comercios y MiPymes del Estado de México.</p>"
+    en: "<p>Manufacturing industries, logistics hubs, retail, and SMEs across the State of Mexico.</p>"
+
+- slug: guanajuato
+  image: states/guanajuato.jpg
+  title:
+    es: Guanajuato
+    en: Guanajuato
+  subtitle:
+    es: Centros Empresariales de Guanajuato · COPARMEX
+    en: Guanajuato Business Centers · COPARMEX
+  short_description:
+    es: "<p>Red estatal conformada por los Centros Empresariales de León, Celaya e Irapuato dentro de la Federación Bajío. Participa en tus votaciones.</p>"
+    en: "<p>State network made up of the León, Celaya, and Irapuato Business Centers within the Bajío Federation. Participate in your elections.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Guanajuato</strong> cuenta con presencia regional a través de los Centros Empresariales de <strong>Zona Metropolitana de León</strong>, <strong>Celaya</strong> e <strong>Irapuato</strong>, integrados en la Federación Bajío de la Confederación Patronal de la República Mexicana.</p>
+      <p>Fortalece el ecosistema productivo del corredor industrial del Bajío —industria automotriz, cuero-calzado, agroindustria, turismo y servicios— mediante representación patronal, formación directiva y participación cívica.</p>
+      <p><strong>Sedes principales:</strong> León, Celaya e Irapuato, Gto. · <strong>Sitio oficial:</strong> <a href="https://coparmexleon.org/" target="_blank" rel="noopener noreferrer">coparmexleon.org</a></p>
+    en: >-
+      <p><strong>COPARMEX Guanajuato</strong> operates through the León Metropolitan Area, Celaya, and Irapuato Business Centers in the Bajío Federation, backing the state's automotive, footwear, agribusiness, and service clusters.</p>
+      <p><strong>Locations:</strong> León, Celaya, and Irapuato, Gto. · <strong>Official site:</strong> <a href="https://coparmexleon.org/" target="_blank" rel="noopener noreferrer">coparmexleon.org</a></p>
+  developer_group:
+    es: Centros Empresariales de León, Celaya e Irapuato · COPARMEX
+    en: León, Celaya & Irapuato Business Centers · COPARMEX
+  local_area:
+    es: León, Celaya e Irapuato, Gto.
+    en: León, Celaya, and Irapuato, Gto.
+  meta_scope:
+    es: Estado de Guanajuato · Federación Bajío
+    en: State of Guanajuato · Bajío Federation
+  purpose_of_action:
+    es: "<p>Facilitar votaciones estatales y de centro con padrón verificado para las empresas afiliadas del corredor industrial guanajuatense.</p>"
+    en: "<p>Facilitate verified state and center elections for affiliated businesses across Guanajuato's industrial corridor.</p>"
+  internal_organisation:
+    es: "<p>Centros Empresariales de León, Celaya e Irapuato integrados en la Federación Bajío.</p>"
+    en: "<p>León, Celaya, and Irapuato Business Centers integrated into the Bajío Federation.</p>"
+  composition:
+    es: "<p>Empresas industriales, agroalimentarias, comerciales y de servicios afiliadas en Guanajuato.</p>"
+    en: "<p>Industrial, agribusiness, commercial, and service enterprises affiliated in Guanajuato.</p>"
+
+- slug: guerrero
+  image: states/guerrero.jpg
+  title:
+    es: Guerrero
+    en: Guerrero
+  subtitle:
+    es: Centros Empresariales de Acapulco y Chilpancingo · COPARMEX
+    en: Acapulco & Chilpancingo Business Centers · COPARMEX
+  short_description:
+    es: "<p>Presencia de COPARMEX en Acapulco y Chilpancingo dentro de la Federación Suroeste. Consulta y participa en las elecciones activas.</p>"
+    en: "<p>COPARMEX presence in Acapulco and Chilpancingo within the Southwest Federation. View and participate in active elections.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Guerrero</strong> opera mediante los Centros Empresariales de <strong>Acapulco</strong> y <strong>Chilpancingo</strong>, adscritos a la Federación Suroeste de la Confederación Patronal de la República Mexicana.</p>
+      <p>Acompaña a empresarios del sector turístico, comercio, servicios, construcción y agroindustria, impulsando la reactivación económica, la seguridad jurídica y el fortalecimiento de las MiPymes guerrerenses.</p>
+      <p><strong>Sedes principales:</strong> Acapulco y Chilpancingo, Gro. · <strong>Sitio oficial:</strong> <a href="https://coparmexchilpancingo.org.mx/" target="_blank" rel="noopener noreferrer">coparmexchilpancingo.org.mx</a></p>
+    en: >-
+      <p><strong>COPARMEX Guerrero</strong> operates through the Acapulco and Chilpancingo Business Centers in the Southwest Federation, supporting tourism, trade, construction, and SME recovery across the state.</p>
+      <p><strong>Locations:</strong> Acapulco and Chilpancingo, Gro. · <strong>Official site:</strong> <a href="https://coparmexchilpancingo.org.mx/" target="_blank" rel="noopener noreferrer">coparmexchilpancingo.org.mx</a></p>
+  developer_group:
+    es: Centros Empresariales de Acapulco y Chilpancingo · COPARMEX
+    en: Acapulco & Chilpancingo Business Centers · COPARMEX
+  local_area:
+    es: Acapulco y Chilpancingo, Gro.
+    en: Acapulco and Chilpancingo, Gro.
+  meta_scope:
+    es: Estado de Guerrero · Federación Suroeste
+    en: State of Guerrero · Southwest Federation
+  purpose_of_action:
+    es: "<p>Ofrecer un entorno digital confiable para que los socios de Acapulco, Chilpancingo y Guerrero participen en votaciones del centro.</p>"
+    en: "<p>Provide a trustworthy digital environment for Acapulco, Chilpancingo, and Guerrero members to vote in center elections.</p>"
+  internal_organisation:
+    es: "<p>Centros Empresariales de Acapulco y Chilpancingo coordinados dentro de la Federación Suroeste.</p>"
+    en: "<p>Acapulco and Chilpancingo Business Centers coordinated within the Southwest Federation.</p>"
+  composition:
+    es: "<p>Empresas turísticas, hoteleras, comerciales y de servicios afiliadas en Guerrero.</p>"
+    en: "<p>Tourism, hospitality, commercial, and service enterprises affiliated in Guerrero.</p>"
+
+- slug: hidalgo
+  image: states/hidalgo.jpg
+  title:
+    es: Hidalgo
+    en: Hidalgo
+  subtitle:
+    es: Centro Empresarial de Hidalgo · COPARMEX
+    en: Hidalgo Business Center · COPARMEX
+  short_description:
+    es: "<p>Centro Empresarial de Hidalgo con sede en Pachuca, integrante de la Federación Centro. Consulta y vota en las elecciones estatales.</p>"
+    en: "<p>Hidalgo Business Center based in Pachuca, part of the Central Federation. View and vote in state elections.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Hidalgo</strong> (Centro Empresarial de Hidalgo) forma parte de la Federación Centro de la Confederación Patronal de la República Mexicana, con sede en Pachuca de Soto.</p>
+      <p>Representa y capacita a empresas hidalguenses de manufactura, logística, construcción, minería, comercio y servicios, fomentando el emprendimiento formal y el desarrollo económico regional.</p>
+      <p><strong>Sede principal:</strong> Pachuca de Soto, Hgo. · <strong>Sitio oficial:</strong> <a href="https://www.coparmexhidalgo.org.mx/" target="_blank" rel="noopener noreferrer">coparmexhidalgo.org.mx</a></p>
+    en: >-
+      <p><strong>COPARMEX Hidalgo</strong> is based in Pachuca within the Central Federation, representing manufacturing, logistics, construction, mining, trade, and service companies across Hidalgo.</p>
+      <p><strong>Headquarters:</strong> Pachuca de Soto, Hgo. · <strong>Official site:</strong> <a href="https://www.coparmexhidalgo.org.mx/" target="_blank" rel="noopener noreferrer">coparmexhidalgo.org.mx</a></p>
+  developer_group:
+    es: Centro Empresarial de Hidalgo · COPARMEX
+    en: Hidalgo Business Center · COPARMEX
+  local_area:
+    es: Pachuca de Soto, Hgo.
+    en: Pachuca de Soto, Hgo.
+  meta_scope:
+    es: Estado de Hidalgo · Federación Centro
+    en: State of Hidalgo · Central Federation
+  purpose_of_action:
+    es: "<p>Realizar votaciones internas y consultas estratégicas entre los socios del Centro Empresarial de Hidalgo.</p>"
+    en: "<p>Conduct internal elections and strategic consultations among Hidalgo Business Center members.</p>"
+  internal_organisation:
+    es: "<p>Consejo Directivo, Presidencia estatal y Comisiones de Trabajo integradas a la Federación Centro.</p>"
+    en: "<p>State Board of Directors, Presidency, and Work Commissions integrated into the Central Federation.</p>"
+  composition:
+    es: "<p>Empresas afiliadas de los corredores industriales, comerciales y de servicios de Hidalgo.</p>"
+    en: "<p>Affiliated companies across Hidalgo's industrial, commercial, and service corridors.</p>"
+
+- slug: jalisco
+  image: states/jalisco.jpg
+  title:
+    es: Jalisco
+    en: Jalisco
+  subtitle:
+    es: Centro Empresarial de Jalisco · COPARMEX Jalisco
+    en: Jalisco Business Center · COPARMEX Jalisco
+  short_description:
+    es: "<p>Red estatal encabezada por COPARMEX Jalisco (Guadalajara) junto con Puerto Vallarta, Tepatitlán y Encarnación de Díaz.</p>"
+    en: "<p>State network led by COPARMEX Jalisco (Guadalajara) alongside Puerto Vallarta, Tepatitlán, and Encarnación de Díaz.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Jalisco</strong> es uno de los Centros Empresariales más sólidos del país y encabeza la presencia estatal de la Federación Occidente junto con los centros de <strong>Puerto Vallarta</strong>, <strong>Tepatitlán</strong> y <strong>Encarnación de Díaz</strong>.</p>
+      <p>Agrupa a empresas líderes en tecnología, electrónica, agroindustria, turismo, comercio y servicios, impulsando la innovación, la cultura laboral responsable, el desarrollo de MiPymes y la participación cívica.</p>
+      <p><strong>Sedes principales:</strong> Guadalajara, Puerto Vallarta, Tepatitlán y Encarnación de Díaz, Jal. · <strong>Sitio oficial:</strong> <a href="https://coparmexjal.org.mx/" target="_blank" rel="noopener noreferrer">coparmexjal.org.mx</a></p>
+    en: >-
+      <p><strong>COPARMEX Jalisco</strong> leads the Western Federation's state presence alongside Puerto Vallarta, Tepatitlán, and Encarnación de Díaz, representing technology, agribusiness, tourism, commerce, and SME leaders.</p>
+      <p><strong>Locations:</strong> Guadalajara, Puerto Vallarta, Tepatitlán, and Encarnación de Díaz, Jal. · <strong>Official site:</strong> <a href="https://coparmexjal.org.mx/" target="_blank" rel="noopener noreferrer">coparmexjal.org.mx</a></p>
+  developer_group:
+    es: Centro Empresarial de Jalisco (Federación Occidente) · COPARMEX
+    en: Jalisco Business Center (Western Federation) · COPARMEX
+  local_area:
+    es: Guadalajara y Área Metropolitana, Jal.
+    en: Guadalajara Metropolitan Area, Jal.
+  meta_scope:
+    es: Estado de Jalisco · Federación Occidente
+    en: State of Jalisco · Western Federation
+  purpose_of_action:
+    es: "<p>Brindar a los socios de COPARMEX Jalisco un canal formal de votación en línea para elecciones de consejo y consultas empresariales.</p>"
+    en: "<p>Provide COPARMEX Jalisco members with a formal online voting channel for board elections and consultations.</p>"
+  internal_organisation:
+    es: "<p>Consejo Directivo de COPARMEX Jalisco, comisiones técnicas y centros regionales en Puerto Vallarta, Tepatitlán y Los Altos.</p>"
+    en: "<p>COPARMEX Jalisco Board of Directors, technical commissions, and regional centers in Puerto Vallarta, Tepatitlán, and Los Altos.</p>"
+  composition:
+    es: "<p>Empresas de tecnología, agroindustria, manufactura, turismo, comercio y servicios afiliadas en Jalisco.</p>"
+    en: "<p>Technology, agribusiness, manufacturing, tourism, commerce, and service businesses affiliated in Jalisco.</p>"
+
+- slug: michoacan
+  image: states/michoacan.jpg
+  title:
+    es: Michoacán
+    en: Michoacán
+  subtitle:
+    es: Centro Empresarial de Michoacán · COPARMEX
+    en: Michoacán Business Center · COPARMEX
+  short_description:
+    es: "<p>Centro Empresarial de Michoacán con sede en Morelia, integrante de la Federación Bajío. Consulta las elecciones activas de tu estado.</p>"
+    en: "<p>Michoacán Business Center based in Morelia within the Bajío Federation. View active elections in your state.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Michoacán</strong> (Centro Empresarial de Michoacán) forma parte de la Federación Bajío de la Confederación Patronal de la República Mexicana, con sede principal en Morelia.</p>
+      <p>Representa a empresas agroexportadoras, comerciales, logísticas, turísticas y de servicios de la entidad, promoviendo el Estado de derecho, la competitividad empresarial y la creación de empleos formales.</p>
+      <p><strong>Sede principal:</strong> Morelia, Mich. · <strong>Directorio nacional:</strong> <a href="https://coparmex.org.mx/" target="_blank" rel="noopener noreferrer">coparmex.org.mx</a></p>
+    en: >-
+      <p><strong>COPARMEX Michoacán</strong> is headquartered in Morelia within the Bajío Federation, representing agro-export, logistics, tourism, trade, and service companies across the state.</p>
+      <p><strong>Headquarters:</strong> Morelia, Mich. · <strong>National directory:</strong> <a href="https://coparmex.org.mx/" target="_blank" rel="noopener noreferrer">coparmex.org.mx</a></p>
+  developer_group:
+    es: Centro Empresarial de Michoacán · COPARMEX
+    en: Michoacán Business Center · COPARMEX
+  local_area:
+    es: Morelia, Mich.
+    en: Morelia, Mich.
+  meta_scope:
+    es: Estado de Michoacán · Federación Bajío
+    en: State of Michoacán · Bajío Federation
+  purpose_of_action:
+    es: "<p>Gestionar votaciones verificadas y consultas empresariales para los socios afiliados a COPARMEX Michoacán.</p>"
+    en: "<p>Manage verified elections and business consultations for members affiliated with COPARMEX Michoacán.</p>"
+  internal_organisation:
+    es: "<p>Consejo Directivo estatal, Presidencia y comisiones temáticas coordinadas con la Federación Bajío.</p>"
+    en: "<p>State Board of Directors, Presidency, and thematic commissions coordinated with the Bajío Federation.</p>"
+  composition:
+    es: "<p>Empresas agroindustriales, exportadoras, comerciales y MiPymes de Michoacán.</p>"
+    en: "<p>Agribusiness, export, commercial, and SME enterprises in Michoacán.</p>"
+
+- slug: morelos
+  image: states/morelos.jpg
+  title:
+    es: Morelos
+    en: Morelos
+  subtitle:
+    es: Centro Empresarial de Morelos · COPARMEX
+    en: Morelos Business Center · COPARMEX
+  short_description:
+    es: "<p>Centro Empresarial de Morelos con sede en Cuernavaca, parte de la Federación Suroeste. Participa en las votaciones vigentes.</p>"
+    en: "<p>Morelos Business Center based in Cuernavaca within the Southwest Federation. Participate in active elections.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Morelos</strong> (Centro Empresarial de Morelos) integra la Federación Suroeste de la Confederación Patronal de la República Mexicana con sede en Cuernavaca.</p>
+      <p>Respalda a empresas de manufactura, industria farmacéutica, turismo, educación, comercio y servicios de todo el estado, impulsando seguridad, formalidad y desarrollo económico incluyente.</p>
+      <p><strong>Sede principal:</strong> Cuernavaca, Mor. · <strong>Sitio oficial:</strong> <a href="https://coparmexmorelos.org/" target="_blank" rel="noopener noreferrer">coparmexmorelos.org</a></p>
+    en: >-
+      <p><strong>COPARMEX Morelos</strong> is based in Cuernavaca within the Southwest Federation, supporting manufacturing, pharmaceutical, tourism, education, and service businesses throughout the state.</p>
+      <p><strong>Headquarters:</strong> Cuernavaca, Mor. · <strong>Official site:</strong> <a href="https://coparmexmorelos.org/" target="_blank" rel="noopener noreferrer">coparmexmorelos.org</a></p>
+  developer_group:
+    es: Centro Empresarial de Morelos · COPARMEX
+    en: Morelos Business Center · COPARMEX
+  local_area:
+    es: Cuernavaca, Mor.
+    en: Cuernavaca, Mor.
+  meta_scope:
+    es: Estado de Morelos · Federación Suroeste
+    en: State of Morelos · Southwest Federation
+  purpose_of_action:
+    es: "<p>Habilitar procesos electorales internos y consultas institucionales para las empresas socias de Morelos.</p>"
+    en: "<p>Enable internal elections and institutional consultations for Morelos member companies.</p>"
+  internal_organisation:
+    es: "<p>Consejo Directivo estatal, Presidencia y comisiones de trabajo vinculadas a la Federación Suroeste.</p>"
+    en: "<p>State Board of Directors, Presidency, and work commissions within the Southwest Federation.</p>"
+  composition:
+    es: "<p>Empresas industriales, turísticas, comerciales y de servicios afiliadas en Morelos.</p>"
+    en: "<p>Industrial, tourism, commercial, and service businesses affiliated in Morelos.</p>"
+
+- slug: nayarit
+  image: states/nayarit.jpg
+  title:
+    es: Nayarit
+    en: Nayarit
+  subtitle:
+    es: Centro Empresarial de Nayarit · COPARMEX
+    en: Nayarit Business Center · COPARMEX
+  short_description:
+    es: "<p>COPARMEX Nayarit (Tepic) y Delegación Riviera Nayarit dentro de la Federación Occidente. Consulta las votaciones de tu entidad.</p>"
+    en: "<p>COPARMEX Nayarit (Tepic) and Riviera Nayarit Delegation within the Western Federation. View elections in your state.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Nayarit</strong> opera desde su sede en <strong>Tepic</strong> y a través de la <strong>Delegación Riviera Nayarit</strong> (Bahía de Banderas), formando parte de la Federación Occidente de la Confederación Patronal de la República Mexicana.</p>
+      <p>Promueve el crecimiento sostenible del turismo, la agroindustria, el comercio y los servicios, brindando representación patronal y asesoría a empleadores y MiPymes nayaritas.</p>
+      <p><strong>Sedes principales:</strong> Tepic y Riviera Nayarit, Nay. · <strong>Sitios oficiales:</strong> <a href="https://coparmexrivieranayarit.com/" target="_blank" rel="noopener noreferrer">coparmexrivieranayarit.com</a> · <a href="https://coparmex.org.mx/" target="_blank" rel="noopener noreferrer">coparmex.org.mx</a></p>
+    en: >-
+      <p><strong>COPARMEX Nayarit</strong> operates from Tepic and its Riviera Nayarit Delegation within the Western Federation, advancing sustainable tourism, agribusiness, commerce, and SME growth.</p>
+      <p><strong>Locations:</strong> Tepic and Riviera Nayarit, Nay. · <strong>Official sites:</strong> <a href="https://coparmexrivieranayarit.com/" target="_blank" rel="noopener noreferrer">coparmexrivieranayarit.com</a> · <a href="https://coparmex.org.mx/" target="_blank" rel="noopener noreferrer">coparmex.org.mx</a></p>
+  developer_group:
+    es: Centro Empresarial de Nayarit y Riviera Nayarit · COPARMEX
+    en: Nayarit & Riviera Nayarit Business Center · COPARMEX
+  local_area:
+    es: Tepic y Bahía de Banderas, Nay.
+    en: Tepic and Bahía de Banderas, Nay.
+  meta_scope:
+    es: Estado de Nayarit · Federación Occidente
+    en: State of Nayarit · Western Federation
+  purpose_of_action:
+    es: "<p>Ofrecer votaciones verificadas y consultas sectoriales a las empresas afiliadas de Tepic, Riviera Nayarit y la entidad.</p>"
+    en: "<p>Offer verified elections and sector consultations to affiliated businesses in Tepic, Riviera Nayarit, and the state.</p>"
+  internal_organisation:
+    es: "<p>Consejo Directivo estatal, Delegación Riviera Nayarit y comisiones de trabajo de la Federación Occidente.</p>"
+    en: "<p>State Board of Directors, Riviera Nayarit Delegation, and Western Federation work commissions.</p>"
+  composition:
+    es: "<p>Empresas turísticas, agroindustriales, comerciales y de servicios afiliadas en Nayarit.</p>"
+    en: "<p>Tourism, agribusiness, commercial, and service businesses affiliated in Nayarit.</p>"
+
+- slug: nuevo-leon
+  image: states/nuevo-leon.jpg
+  title:
+    es: Nuevo León
+    en: Nuevo León
+  subtitle:
+    es: Centro Empresarial de Nuevo León · COPARMEX Nuevo León
+    en: Nuevo León Business Center · COPARMEX Nuevo León
+  short_description:
+    es: "<p>Centro Empresarial de Nuevo León (Monterrey), referente histórico de la Confederación Patronal desde 1929. Consulta las elecciones activas.</p>"
+    en: "<p>Nuevo León Business Center (Monterrey), historic cornerstone of the Confederation since 1929. View active elections.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Nuevo León</strong> (Centro Empresarial de Nuevo León) es cuna histórica del movimiento patronal impulsado en 1929 por Don Luis G. Sada y pilar de la Federación Norte de la Confederación Patronal de la República Mexicana.</p>
+      <p>Representa a empleadores de sectores industriales, comerciales, financieros, tecnológicos y de servicios en Monterrey y su área metropolitana, promoviendo la competitividad global, el diálogo laboral armónico y la excelencia empresarial.</p>
+      <p><strong>Sede principal:</strong> Monterrey, N.L. · <strong>Sitio oficial:</strong> <a href="https://coparmexnl.org.mx/" target="_blank" rel="noopener noreferrer">coparmexnl.org.mx</a></p>
+    en: >-
+      <p><strong>COPARMEX Nuevo León</strong> is the historic birthplace of the employers' movement founded in 1929 and a pillar of the Northern Federation, serving industrial, technology, commercial, and service leaders across Greater Monterrey.</p>
+      <p><strong>Headquarters:</strong> Monterrey, N.L. · <strong>Official site:</strong> <a href="https://coparmexnl.org.mx/" target="_blank" rel="noopener noreferrer">coparmexnl.org.mx</a></p>
+  developer_group:
+    es: Centro Empresarial de Nuevo León · COPARMEX Nuevo León
+    en: Nuevo León Business Center · COPARMEX Nuevo León
+  local_area:
+    es: Monterrey y Área Metropolitana, N.L.
+    en: Monterrey Metropolitan Area, N.L.
+  meta_scope:
+    es: Estado de Nuevo León · Federación Norte
+    en: State of Nuevo León · Northern Federation
+  purpose_of_action:
+    es: "<p>Garantizar procesos electorales internos seguros y consultas técnicas entre las empresas socias de Nuevo León.</p>"
+    en: "<p>Ensure secure internal elections and technical consultations among Nuevo León member companies.</p>"
+  internal_organisation:
+    es: "<p>Consejo Directivo, Presidencia estatal y comisiones especializadas en materia laboral, fiscal, competitividad y capital humano.</p>"
+    en: "<p>Board of Directors, State Presidency, and specialized commissions on labor, tax, competitiveness, and human capital.</p>"
+  composition:
+    es: "<p>Empresas industriales, corporativos, empresas tecnológicas y MiPymes afiliadas a COPARMEX Nuevo León.</p>"
+    en: "<p>Industrial firms, corporations, technology companies, and SMEs affiliated with COPARMEX Nuevo León.</p>"
+
+- slug: oaxaca
+  image: states/oaxaca.jpg
+  title:
+    es: Oaxaca
+    en: Oaxaca
+  subtitle:
+    es: Centro Empresarial de Oaxaca · COPARMEX
+    en: Oaxaca Business Center · COPARMEX
+  short_description:
+    es: "<p>Centro Empresarial de Oaxaca perteneciente a la Federación Oaxaca-Veracruz. Consulta y participa en las votaciones de tu estado.</p>"
+    en: "<p>Oaxaca Business Center within the Oaxaca-Veracruz Federation. View and participate in active elections in your state.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Oaxaca</strong> (Centro Empresarial de Oaxaca) integra la Federación Oaxaca-Veracruz de la Confederación Patronal de la República Mexicana.</p>
+      <p>Impulsa el emprendimiento local, el turismo cultural y gastronómico, la agroindustria, las cadenas productivas del Istmo y el fortalecimiento de las MiPymes oaxaqueñas bajo principios de legalidad y desarrollo inclusivo.</p>
+      <p><strong>Sede principal:</strong> Oaxaca de Juárez, Oax. · <strong>Sitio oficial:</strong> <a href="https://coparmexoaxaca.org/" target="_blank" rel="noopener noreferrer">coparmexoaxaca.org</a></p>
+    en: >-
+      <p><strong>COPARMEX Oaxaca</strong> belongs to the Oaxaca-Veracruz Federation, supporting cultural tourism, agribusiness, Isthmus value chains, and local SMEs under principles of legality and inclusive growth.</p>
+      <p><strong>Headquarters:</strong> Oaxaca de Juárez, Oax. · <strong>Official site:</strong> <a href="https://coparmexoaxaca.org/" target="_blank" rel="noopener noreferrer">coparmexoaxaca.org</a></p>
+  developer_group:
+    es: Centro Empresarial de Oaxaca · COPARMEX
+    en: Oaxaca Business Center · COPARMEX
+  local_area:
+    es: Oaxaca de Juárez, Oax.
+    en: Oaxaca de Juárez, Oax.
+  meta_scope:
+    es: Estado de Oaxaca · Federación Oaxaca-Veracruz
+    en: State of Oaxaca · Oaxaca-Veracruz Federation
+  purpose_of_action:
+    es: "<p>Facilitar elecciones internas verificadas y consultas empresariales para los socios de COPARMEX Oaxaca.</p>"
+    en: "<p>Facilitate verified internal elections and business consultations for COPARMEX Oaxaca members.</p>"
+  internal_organisation:
+    es: "<p>Consejo Directivo estatal, Presidencia y comisiones de trabajo vinculadas a la Federación Oaxaca-Veracruz.</p>"
+    en: "<p>State Board of Directors, Presidency, and work commissions linked to the Oaxaca-Veracruz Federation.</p>"
+  composition:
+    es: "<p>Empresas turísticas, agroindustriales, artesanales, comerciales y de servicios afiliadas en Oaxaca.</p>"
+    en: "<p>Tourism, agribusiness, artisan, commercial, and service enterprises affiliated in Oaxaca.</p>"
+
+- slug: puebla
+  image: states/puebla.jpg
+  title:
+    es: Puebla
+    en: Puebla
+  subtitle:
+    es: Centros Empresariales de Puebla · COPARMEX Puebla
+    en: Puebla Business Centers · COPARMEX Puebla
+  short_description:
+    es: "<p>Red estatal conformada por COPARMEX Puebla, Tehuacán y San Martín Texmelucan dentro de la Federación Sur. Participa en las votaciones.</p>"
+    en: "<p>State network made up of COPARMEX Puebla, Tehuacán, and San Martín Texmelucan within the Southern Federation. Participate in elections.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Puebla</strong> encabeza la presencia estatal de la Federación Sur de la Confederación Patronal de la República Mexicana junto con los Centros Empresariales de <strong>Tehuacán</strong> y <strong>San Martín Texmelucan</strong>.</p>
+      <p>Representa a empresas automotrices, manufactureras, textiles, agroindustriales, educativas, turísticas y de servicios, promoviendo la competitividad, la cultura de la legalidad y el desarrollo sostenible con sentido humano.</p>
+      <p><strong>Sedes principales:</strong> Heroica Puebla de Zaragoza, Tehuacán y San Martín Texmelucan, Pue. · <strong>Sitio oficial:</strong> <a href="https://coparmexpuebla.org/" target="_blank" rel="noopener noreferrer">coparmexpuebla.org</a></p>
+    en: >-
+      <p><strong>COPARMEX Puebla</strong> leads the Southern Federation's state network alongside Tehuacán and San Martín Texmelucan, representing automotive, textile, manufacturing, education, and tourism enterprises.</p>
+      <p><strong>Locations:</strong> Puebla, Tehuacán, and San Martín Texmelucan, Pue. · <strong>Official site:</strong> <a href="https://coparmexpuebla.org/" target="_blank" rel="noopener noreferrer">coparmexpuebla.org</a></p>
+  developer_group:
+    es: Centros Empresariales de Puebla, Tehuacán y San Martín · COPARMEX
+    en: Puebla, Tehuacán & San Martín Business Centers · COPARMEX
+  local_area:
+    es: Heroica Puebla de Zaragoza, Pue.
+    en: Puebla, Pue.
+  meta_scope:
+    es: Estado de Puebla · Federación Sur
+    en: State of Puebla · Southern Federation
+  purpose_of_action:
+    es: "<p>Proporcionar un canal digital auditable para elecciones de consejo y consultas de los Centros Empresariales de Puebla.</p>"
+    en: "<p>Provide an auditable digital channel for board elections and consultations across Puebla's Business Centers.</p>"
+  internal_organisation:
+    es: "<p>Centros Empresariales de Puebla, Tehuacán y San Martín Texmelucan articulados en la Federación Sur.</p>"
+    en: "<p>Puebla, Tehuacán, and San Martín Texmelucan Business Centers coordinated within the Southern Federation.</p>"
+  composition:
+    es: "<p>Empresas industriales, educativas, comerciales, turísticas y MiPymes de Puebla.</p>"
+    en: "<p>Industrial, educational, commercial, tourism, and SME enterprises in Puebla.</p>"
+
+- slug: qro
+  legacy_slugs:
+    - queretaro
+  image: queretaro-plaza-armas.jpg
+  creation_date: "1978-12-04"
+  title:
+    es: Querétaro
+    en: Querétaro
+  subtitle:
+    es: Centro Empresarial de Querétaro · COPARMEX
+    en: Queretaro Business Center · COPARMEX
+  short_description:
+    es: "<p>Centro Empresarial del Estado de Querétaro, S.P., fundado el 4 de diciembre de 1978 dentro de la Federación Bajío. Consulta y participa en las votaciones activas de tu centro.</p>"
+    en: "<p>Querétaro State Business Center, founded December 4, 1978 within the Bajío Federation. View and participate in active elections for your center.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Querétaro</strong> (<em>Centro Empresarial del Estado de Querétaro, S.P.</em>) fue establecido legalmente como Sindicato Patronal el <strong>4 de diciembre de 1978</strong> y forma parte de la <strong>Federación Bajío</strong> de la Confederación Patronal de la República Mexicana, sindicato patronal independiente, apartidista y de afiliación voluntaria fundado a nivel nacional el 26 de septiembre de 1929.</p>
+      <p>Su misión es unir, representar, defender y promover los intereses del sector empresarial queretano —micro, pequeñas, medianas y grandes empresas de sectores como aeroespacial, automotriz, tecnologías de información, agroindustria, turismo, comercio y servicios—, impulsando la competitividad, el Estado de derecho, la formalidad laboral y el desarrollo inclusivo.</p>
+      <p><strong>20 Comisiones de Trabajo especializadas:</strong> Agropecuaria, Agua, Comercio Exterior, Compromiso Social Empresarial, Cultura y Desarrollo Inclusivo, Educación, Emprendimiento, Empresarios Jóvenes, Energía, Evolución y Bienestar Empresarial, Fintech, Fiscal, Industrias Creativas, Laboral, Mejora Regulatoria, MiPymes, Salud, Tecnologías de Información, Turismo y Vivienda.</p>
+      <p><strong>Sede oficial:</strong> Av. Fray Luis de León No. 1501, Fraccionamiento Centro Sur, C.P. 76090, Santiago de Querétaro, Qro.<br>
+      <strong>Teléfono:</strong> <a href="tel:+524422482150">+52 (442) 248 2150</a> · <strong>Horario de atención:</strong> Lunes a jueves de 09:00 a 14:00 y de 16:00 a 18:00 hrs.; viernes de 09:00 a 15:00 hrs.<br>
+      <strong>Sitio oficial:</strong> <a href="https://coparmexqro.org/" target="_blank" rel="noopener noreferrer">coparmexqro.org</a></p>
+    en: >-
+      <p><strong>COPARMEX Querétaro</strong> (<em>Centro Empresarial del Estado de Querétaro, S.P.</em>) was legally established on <strong>December 4, 1978</strong> as part of the <strong>Bajío Federation</strong> of the Mexican Employers' Confederation, an independent, non-partisan employers' confederation founded nationally in 1929.</p>
+      <p>It represents micro, small, medium, and large businesses across Querétaro's aerospace, automotive, IT, agribusiness, tourism, trade, and service sectors, advancing competitiveness, rule of law, and inclusive development.</p>
+      <p><strong>20 Specialized Work Commissions:</strong> Agriculture, Water, Foreign Trade, Corporate Social Commitment, Culture & Inclusive Development, Education, Entrepreneurship, Young Entrepreneurs, Energy, Business Evolution & Wellbeing, Fintech, Tax, Creative Industries, Labor, Regulatory Improvement, SMEs, Health, Information Technology, Tourism, and Housing.</p>
+      <p><strong>Headquarters:</strong> Av. Fray Luis de León No. 1501, Centro Sur, C.P. 76090, Santiago de Querétaro, Qro.<br>
+      <strong>Phone:</strong> <a href="tel:+524422482150">+52 (442) 248 2150</a> · <strong>Hours:</strong> Mon–Thu 09:00–14:00 & 16:00–18:00; Fri 09:00–15:00.<br>
+      <strong>Official site:</strong> <a href="https://coparmexqro.org/" target="_blank" rel="noopener noreferrer">coparmexqro.org</a></p>
+  developer_group:
+    es: Centro Empresarial del Estado de Querétaro, S.P. (COPARMEX Querétaro)
+    en: Querétaro State Business Center (COPARMEX Querétaro)
+  local_area:
+    es: Av. Fray Luis de León No. 1501, Centro Sur, C.P. 76090, Santiago de Querétaro, Qro.
+    en: Av. Fray Luis de León No. 1501, Centro Sur, 76090, Santiago de Querétaro, Qro.
+  meta_scope:
+    es: Estado de Querétaro (18 municipios) · Federación Bajío
+    en: State of Querétaro (18 municipalities) · Bajío Federation
+  target:
+    es: Empresas socias, consejeros, integrantes de comisiones y padrón autorizado de COPARMEX Querétaro
+    en: Member companies, board members, commission participants, and verified voters of COPARMEX Querétaro
+  participatory_scope:
+    es: Elecciones de Presidencia, Consejo Directivo, comisiones de trabajo y consultas empresariales de Querétaro
+    en: Elections for Presidency, Board of Directors, work commissions, and business consultations in Querétaro
+  participatory_structure:
+    es: Votación electrónica confidencial con validación de correo mediante padrón CSV autorizado por elección (1 voto único por socio)
+    en: Confidential online voting with email verification against an authorized CSV voter roll per election (1 vote per member)
+  purpose_of_action:
+    es: "<p>Fortalecer la gobernanza democrática de COPARMEX Querétaro permitiendo a las empresas socias votar en elecciones de Presidencia, Consejo Directivo y consultas estratégicas del Centro Empresarial con padrón verificado.</p>"
+    en: "<p>Strengthen COPARMEX Querétaro's democratic governance by allowing member businesses to vote in Presidency, Board, and strategic center elections with a verified voter roll.</p>"
+  internal_organisation:
+    es: "<p>Asamblea General de Socios, Consejo Directivo, Presidencia, Dirección General y 20 Comisiones de Trabajo especializadas integradas a la Federación Bajío de COPARMEX Nacional.</p>"
+    en: "<p>General Assembly of Members, Board of Directors, Presidency, General Management, and 20 specialized Work Commissions within COPARMEX's Bajío Federation.</p>"
+  composition:
+    es: "<p>Cientos de micro, pequeñas, medianas y grandes empresas queretanas afiliadas voluntariamente, junto con su capítulo de Empresarios Jóvenes y consejeros sectoriales.</p>"
+    en: "<p>Hundreds of voluntarily affiliated micro, small, medium, and large enterprises in Querétaro, alongside its Young Entrepreneurs chapter and sector councilors.</p>"
+  special_features:
+    es: "<p>Atención presencial y telefónica en +52 (442) 248 2150 (Lunes a jueves 09:00–14:00 y 16:00–18:00; viernes 09:00–15:00). Portal oficial: <a href=\"https://coparmexqro.org/\" target=\"_blank\" rel=\"noopener noreferrer\">coparmexqro.org</a>.</p>"
+    en: "<p>Office & phone support at +52 (442) 248 2150 (Mon–Thu 09:00–14:00 & 16:00–18:00; Fri 09:00–15:00). Official portal: <a href=\"https://coparmexqro.org/\" target=\"_blank\" rel=\"noopener noreferrer\">coparmexqro.org</a>.</p>"
+
+- slug: quintana-roo
+  image: states/quintana-roo.jpg
+  title:
+    es: Quintana Roo
+    en: Quintana Roo
+  subtitle:
+    es: Centros Empresariales de Quintana Roo · COPARMEX
+    en: Quintana Roo Business Centers · COPARMEX
+  short_description:
+    es: "<p>Red estatal conformada por Quintana Roo (Cancún), Riviera Maya, Cozumel y Chetumal dentro de la Federación Sureste.</p>"
+    en: "<p>State network comprising Quintana Roo (Cancún), Riviera Maya, Cozumel, and Chetumal within the Southeast Federation.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Quintana Roo</strong> reúne cuatro Centros Empresariales de la Federación Sureste: <strong>Quintana Roo</strong> (Cancún), <strong>Riviera Maya</strong> (Playa del Carmen), <strong>Cozumel</strong> y <strong>Chetumal</strong>.</p>
+      <p>Representa al empresariado del Caribe Mexicano en turismo, hospitalidad, servicios, comercio, desarrollo inmobiliario y sostenibilidad ambiental, promoviendo certeza jurídica y competitividad internacional.</p>
+      <p><strong>Sedes principales:</strong> Cancún, Playa del Carmen, Cozumel y Chetumal, Q. Roo · <strong>Sitios oficiales:</strong> <a href="https://coparmexqroo.org.mx/" target="_blank" rel="noopener noreferrer">coparmexqroo.org.mx</a> · <a href="https://www.coparmexchetumal.com/" target="_blank" rel="noopener noreferrer">coparmexchetumal.com</a></p>
+    en: >-
+      <p><strong>COPARMEX Quintana Roo</strong> unites four Southeast Federation Business Centers—Cancún, Riviera Maya, Cozumel, and Chetumal—representing tourism, hospitality, commerce, and sustainable development across the Mexican Caribbean.</p>
+      <p><strong>Locations:</strong> Cancún, Playa del Carmen, Cozumel, and Chetumal, Q. Roo · <strong>Official sites:</strong> <a href="https://coparmexqroo.org.mx/" target="_blank" rel="noopener noreferrer">coparmexqroo.org.mx</a> · <a href="https://www.coparmexchetumal.com/" target="_blank" rel="noopener noreferrer">coparmexchetumal.com</a></p>
+  developer_group:
+    es: Centros Empresariales de Quintana Roo, Riviera Maya, Cozumel y Chetumal · COPARMEX
+    en: Quintana Roo, Riviera Maya, Cozumel & Chetumal Business Centers · COPARMEX
+  local_area:
+    es: Cancún, Playa del Carmen, Cozumel y Chetumal, Q. Roo
+    en: Cancún, Playa del Carmen, Cozumel, and Chetumal, Q. Roo
+  meta_scope:
+    es: Estado de Quintana Roo · Federación Sureste
+    en: State of Quintana Roo · Southeast Federation
+  purpose_of_action:
+    es: "<p>Habilitar elecciones electrónicas seguras y consultas institucionales para las empresas afiliadas del Caribe Mexicano.</p>"
+    en: "<p>Enable secure electronic elections and institutional consultations for affiliated companies in the Mexican Caribbean.</p>"
+  internal_organisation:
+    es: "<p>Cuatro Centros Empresariales regionales coordinados dentro de la Federación Sureste de COPARMEX.</p>"
+    en: "<p>Four regional Business Centers coordinated within COPARMEX's Southeast Federation.</p>"
+  composition:
+    es: "<p>Empresas turísticas, hoteleras, gastronómicas, comerciales y MiPymes de Quintana Roo.</p>"
+    en: "<p>Tourism, hospitality, dining, retail, and SME enterprises across Quintana Roo.</p>"
+
+- slug: san-luis-potosi
+  image: states/san-luis-potosi.jpg
+  title:
+    es: San Luis Potosí
+    en: San Luis Potosí
+  subtitle:
+    es: Centros Empresariales de San Luis Potosí · COPARMEX
+    en: San Luis Potosí Business Centers · COPARMEX
+  short_description:
+    es: "<p>Integrado por COPARMEX San Luis Potosí y Matehuala y Norte Potosino en la Federación Bajío. Participa en las elecciones vigentes.</p>"
+    en: "<p>Composed of COPARMEX San Luis Potosí and Matehuala & Norte Potosino in the Bajío Federation. Participate in active elections.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX San Luis Potosí</strong> agrupa a los Centros Empresariales de <strong>San Luis Potosí</strong> y <strong>Matehuala y Norte Potosino</strong> dentro de la Federación Bajío de la Confederación Patronal de la República Mexicana.</p>
+      <p>Respalda al sector automotriz, manufacturero, logístico, minero, agropecuario y de servicios del estado, promoviendo empleo formal, vinculación universidad-empresa y responsabilidad social.</p>
+      <p><strong>Sedes principales:</strong> San Luis Potosí y Matehuala, S.L.P. · <strong>Sitio oficial:</strong> <a href="https://coparmexslp.org.mx/" target="_blank" rel="noopener noreferrer">coparmexslp.org.mx</a></p>
+    en: >-
+      <p><strong>COPARMEX San Luis Potosí</strong> brings together the San Luis Potosí and Matehuala & Norte Potosino Business Centers in the Bajío Federation, supporting automotive, logistics, mining, and service sectors.</p>
+      <p><strong>Locations:</strong> San Luis Potosí and Matehuala, S.L.P. · <strong>Official site:</strong> <a href="https://coparmexslp.org.mx/" target="_blank" rel="noopener noreferrer">coparmexslp.org.mx</a></p>
+  developer_group:
+    es: Centros Empresariales de San Luis Potosí y Matehuala · COPARMEX
+    en: San Luis Potosí & Matehuala Business Centers · COPARMEX
+  local_area:
+    es: San Luis Potosí y Matehuala, S.L.P.
+    en: San Luis Potosí and Matehuala, S.L.P.
+  meta_scope:
+    es: Estado de San Luis Potosí · Federación Bajío
+    en: State of San Luis Potosí · Bajío Federation
+  purpose_of_action:
+    es: "<p>Canalizar las votaciones internas y consultas de opinión de las empresas socias potosinas.</p>"
+    en: "<p>Channel internal elections and consultations for San Luis Potosí member companies.</p>"
+  internal_organisation:
+    es: "<p>Centros Empresariales de San Luis Potosí y Matehuala y Norte Potosino integrados a la Federación Bajío.</p>"
+    en: "<p>San Luis Potosí and Matehuala & Norte Potosino Business Centers within the Bajío Federation.</p>"
+  composition:
+    es: "<p>Empresas industriales, logísticas, comerciales y MiPymes afiliadas en San Luis Potosí.</p>"
+    en: "<p>Industrial, logistics, commercial, and SME enterprises affiliated in San Luis Potosí.</p>"
+
+- slug: sinaloa
+  image: states/sinaloa.jpg
+  title:
+    es: Sinaloa
+    en: Sinaloa
+  subtitle:
+    es: Centros Empresariales de Sinaloa · COPARMEX
+    en: Sinaloa Business Centers · COPARMEX
+  short_description:
+    es: "<p>Red estatal conformada por Sinaloa (Culiacán), Mazatlán y del Sur, Valle del Fuerte (Los Mochis) y Guasave en la Federación Pacífico.</p>"
+    en: "<p>State network comprising Sinaloa (Culiacán), Mazatlán, Valle del Fuerte (Los Mochis), and Guasave in the Pacific Federation.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Sinaloa</strong> opera mediante cuatro Centros Empresariales de la Federación Pacífico: <strong>Sinaloa</strong> (Culiacán), <strong>Mazatlán y del Sur de Sinaloa</strong>, <strong>Valle del Fuerte</strong> (Los Mochis) y <strong>Guasave</strong>.</p>
+      <p>Acompaña al liderazgo agroalimentario, pesquero, turístico, comercial y de servicios del estado, fortaleciendo la representación patronal, el emprendimiento y la cultura cívica.</p>
+      <p><strong>Sedes principales:</strong> Culiacán, Mazatlán, Los Mochis y Guasave, Sin. · <strong>Sitios oficiales:</strong> <a href="https://coparmexsinaloa.com/" target="_blank" rel="noopener noreferrer">coparmexsinaloa.com</a> · <a href="https://coparmexmazatlan.org/" target="_blank" rel="noopener noreferrer">coparmexmazatlan.org</a> · <a href="https://www.coparmexlm.com/" target="_blank" rel="noopener noreferrer">coparmexlm.com</a></p>
+    en: >-
+      <p><strong>COPARMEX Sinaloa</strong> spans four Pacific Federation Business Centers—Culiacán, Mazatlán, Valle del Fuerte (Los Mochis), and Guasave—supporting agribusiness, fisheries, tourism, and commerce across the state.</p>
+      <p><strong>Locations:</strong> Culiacán, Mazatlán, Los Mochis, and Guasave, Sin. · <strong>Official sites:</strong> <a href="https://coparmexsinaloa.com/" target="_blank" rel="noopener noreferrer">coparmexsinaloa.com</a> · <a href="https://coparmexmazatlan.org/" target="_blank" rel="noopener noreferrer">coparmexmazatlan.org</a></p>
+  developer_group:
+    es: Centros Empresariales de Culiacán, Mazatlán, Los Mochis y Guasave · COPARMEX
+    en: Culiacán, Mazatlán, Los Mochis & Guasave Business Centers · COPARMEX
+  local_area:
+    es: Culiacán, Mazatlán, Los Mochis y Guasave, Sin.
+    en: Culiacán, Mazatlán, Los Mochis, and Guasave, Sin.
+  meta_scope:
+    es: Estado de Sinaloa · Federación Pacífico
+    en: State of Sinaloa · Pacific Federation
+  purpose_of_action:
+    es: "<p>Organizar votaciones verificadas y consultas empresariales para los cuatro Centros Empresariales de Sinaloa.</p>"
+    en: "<p>Organize verified elections and consultations across Sinaloa's four Business Centers.</p>"
+  internal_organisation:
+    es: "<p>Centros Empresariales de Culiacán, Mazatlán, Valle del Fuerte y Guasave dentro de la Federación Pacífico.</p>"
+    en: "<p>Culiacán, Mazatlán, Valle del Fuerte, and Guasave Business Centers within the Pacific Federation.</p>"
+  composition:
+    es: "<p>Empresas agroalimentarias, turísticas, pesqueras, comerciales y MiPymes sinaloenses.</p>"
+    en: "<p>Agribusiness, tourism, fisheries, commercial, and SME enterprises in Sinaloa.</p>"
+
+- slug: sonora
+  image: states/sonora.jpg
+  title:
+    es: Sonora
+    en: Sonora
+  subtitle:
+    es: Centros Empresariales de Sonora · COPARMEX
+    en: Sonora Business Centers · COPARMEX
+  short_description:
+    es: "<p>Federación Sonora integrada por Norte de Sonora (Hermosillo), Ciudad Obregón, Navojoa y San Luis Río Colorado.</p>"
+    en: "<p>Sonora Federation comprising Northern Sonora (Hermosillo), Ciudad Obregón, Navojoa, and San Luis Río Colorado.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Sonora</strong> conforma la Federación Sonora de la Confederación Patronal de la República Mexicana con cuatro Centros Empresariales: <strong>Norte de Sonora</strong> (Hermosillo), <strong>Ciudad Obregón</strong>, <strong>Navojoa</strong> y <strong>San Luis Río Colorado</strong>.</p>
+      <p>Impulsa el desarrollo de la minería responsable, manufactura aeroespacial y automotriz, agroindustria, energías limpias y comercio fronterizo en todo el estado.</p>
+      <p><strong>Sedes principales:</strong> Hermosillo, Ciudad Obregón, Navojoa y San Luis Río Colorado, Son. · <strong>Sitio oficial:</strong> <a href="https://www.coparmexsonoranorte.org.mx/" target="_blank" rel="noopener noreferrer">coparmexsonoranorte.org.mx</a></p>
+    en: >-
+      <p><strong>COPARMEX Sonora</strong> forms the Sonora Federation with four Business Centers—Hermosillo, Ciudad Obregón, Navojoa, and San Luis Río Colorado—supporting mining, aerospace, agribusiness, clean energy, and border trade.</p>
+      <p><strong>Locations:</strong> Hermosillo, Ciudad Obregón, Navojoa, and San Luis Río Colorado, Son. · <strong>Official site:</strong> <a href="https://www.coparmexsonoranorte.org.mx/" target="_blank" rel="noopener noreferrer">coparmexsonoranorte.org.mx</a></p>
+  developer_group:
+    es: Federación Sonora (Hermosillo, Obregón, Navojoa y SLRC) · COPARMEX
+    en: Sonora Federation (Hermosillo, Obregón, Navojoa & SLRC) · COPARMEX
+  local_area:
+    es: Hermosillo, Ciudad Obregón, Navojoa y San Luis Río Colorado, Son.
+    en: Hermosillo, Ciudad Obregón, Navojoa, and San Luis Río Colorado, Son.
+  meta_scope:
+    es: Estado de Sonora · Federación Sonora
+    en: State of Sonora · Sonora Federation
+  purpose_of_action:
+    es: "<p>Ofrecer un portal seguro de votación y consulta para las empresas afiliadas en los cuatro Centros Empresariales de Sonora.</p>"
+    en: "<p>Provide a secure voting and consultation portal for companies affiliated across Sonora's four Business Centers.</p>"
+  internal_organisation:
+    es: "<p>Federación Sonora con cuatro Centros Empresariales autónomos, Consejos Directivos y comisiones de trabajo.</p>"
+    en: "<p>Sonora Federation with four autonomous Business Centers, Boards of Directors, and work commissions.</p>"
+  composition:
+    es: "<p>Empresas industriales, mineras, agropecuarias, comerciales y de servicios afiliadas en Sonora.</p>"
+    en: "<p>Industrial, mining, agricultural, commercial, and service businesses affiliated in Sonora.</p>"
+
+- slug: tabasco
+  image: states/tabasco.jpg
+  title:
+    es: Tabasco
+    en: Tabasco
+  subtitle:
+    es: Centro Empresarial de Tabasco · COPARMEX
+    en: Tabasco Business Center · COPARMEX
+  short_description:
+    es: "<p>Centro Empresarial de Tabasco con sede en Villahermosa, parte de la Federación Sureste. Consulta y vota en las elecciones activas.</p>"
+    en: "<p>Tabasco Business Center based in Villahermosa within the Southeast Federation. View and vote in active elections.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Tabasco</strong> (Centro Empresarial de Tabasco) forma parte de la Federación Sureste de la Confederación Patronal de la República Mexicana, con sede en Villahermosa.</p>
+      <p>Representa y asesora a empresas de energía, proveeduría industrial, agroindustria tropical, comercio y servicios, fomentando la formalidad laboral, la innovación y el fortalecimiento de las MiPymes tabasqueñas.</p>
+      <p><strong>Sede principal:</strong> Villahermosa, Tab. · <strong>Sitio oficial:</strong> <a href="https://coparmextabasco.mx/" target="_blank" rel="noopener noreferrer">coparmextabasco.mx</a></p>
+    en: >-
+      <p><strong>COPARMEX Tabasco</strong> is headquartered in Villahermosa within the Southeast Federation, supporting energy suppliers, agribusiness, commerce, and local SMEs across Tabasco.</p>
+      <p><strong>Headquarters:</strong> Villahermosa, Tab. · <strong>Official site:</strong> <a href="https://coparmextabasco.mx/" target="_blank" rel="noopener noreferrer">coparmextabasco.mx</a></p>
+  developer_group:
+    es: Centro Empresarial de Tabasco · COPARMEX
+    en: Tabasco Business Center · COPARMEX
+  local_area:
+    es: Villahermosa, Tab.
+    en: Villahermosa, Tab.
+  meta_scope:
+    es: Estado de Tabasco · Federación Sureste
+    en: State of Tabasco · Southeast Federation
+  purpose_of_action:
+    es: "<p>Brindar a los socios de COPARMEX Tabasco un entorno digital confiable para votaciones internas y consultas del centro.</p>"
+    en: "<p>Provide COPARMEX Tabasco members with a trustworthy digital platform for internal votes and consultations.</p>"
+  internal_organisation:
+    es: "<p>Consejo Directivo estatal, Presidencia y comisiones de trabajo integradas en la Federación Sureste.</p>"
+    en: "<p>State Board of Directors, Presidency, and work commissions integrated into the Southeast Federation.</p>"
+  composition:
+    es: "<p>Empresas energéticas, agroindustriales, comerciales y de servicios afiliadas en Tabasco.</p>"
+    en: "<p>Energy, agribusiness, commercial, and service businesses affiliated in Tabasco.</p>"
+
+- slug: tamaulipas
+  image: states/tamaulipas.jpg
+  title:
+    es: Tamaulipas
+    en: Tamaulipas
+  subtitle:
+    es: Centros Empresariales de Tamaulipas · COPARMEX
+    en: Tamaulipas Business Centers · COPARMEX
+  short_description:
+    es: "<p>Red estatal conformada por Tampico, Reynosa, Matamoros, Nuevo Laredo y Ciudad Victoria. Consulta y participa en las elecciones.</p>"
+    en: "<p>State network comprising Tampico, Reynosa, Matamoros, Nuevo Laredo, and Ciudad Victoria. View and participate in elections.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Tamaulipas</strong> agrupa cinco Centros Empresariales estratégicos: <strong>Tampico</strong> (Zona Sur), <strong>Reynosa</strong>, <strong>Matamoros</strong>, <strong>Nuevo Laredo</strong> y <strong>Ciudad Victoria</strong>.</p>
+      <p>Impulsa el comercio internacional fronterizo y portuario, la industria petroquímica y manufacturera, la logística aduanal y el crecimiento de las MiPymes en todo el noreste del país.</p>
+      <p><strong>Sedes principales:</strong> Tampico, Reynosa, Matamoros, Nuevo Laredo y Ciudad Victoria, Tamps. · <strong>Sitio oficial (Zona Sur):</strong> <a href="https://coparmextampico.com.mx/" target="_blank" rel="noopener noreferrer">coparmextampico.com.mx</a></p>
+    en: >-
+      <p><strong>COPARMEX Tamaulipas</strong> brings together five strategic Business Centers—Tampico, Reynosa, Matamoros, Nuevo Laredo, and Ciudad Victoria—supporting border trade, port logistics, petrochemicals, and manufacturing.</p>
+      <p><strong>Locations:</strong> Tampico, Reynosa, Matamoros, Nuevo Laredo, and Ciudad Victoria, Tamps. · <strong>Official site:</strong> <a href="https://coparmextampico.com.mx/" target="_blank" rel="noopener noreferrer">coparmextampico.com.mx</a></p>
+  developer_group:
+    es: Centros Empresariales de Tampico, Reynosa, Matamoros, Nuevo Laredo y Victoria · COPARMEX
+    en: Tampico, Reynosa, Matamoros, Nuevo Laredo & Victoria Business Centers · COPARMEX
+  local_area:
+    es: Tampico, Reynosa, Matamoros, Nuevo Laredo y Ciudad Victoria, Tamps.
+    en: Tampico, Reynosa, Matamoros, Nuevo Laredo, and Ciudad Victoria, Tamps.
+  meta_scope:
+    es: Estado de Tamaulipas · Federación Noreste
+    en: State of Tamaulipas · Northeast Federation
+  purpose_of_action:
+    es: "<p>Centralizar las elecciones internas y consultas verificadas para los cinco Centros Empresariales de Tamaulipas.</p>"
+    en: "<p>Centralize internal elections and verified consultations for Tamaulipas's five Business Centers.</p>"
+  internal_organisation:
+    es: "<p>Cinco Centros Empresariales autónomos que cubren la frontera norte, el centro y la zona conurbada sur del estado.</p>"
+    en: "<p>Five autonomous Business Centers covering northern border cities, the capital, and the southern port metro area.</p>"
+  composition:
+    es: "<p>Empresas aduanales, logísticas, manufactureras, petroquímicas, portuarias y comerciales de Tamaulipas.</p>"
+    en: "<p>Customs, logistics, manufacturing, petrochemical, port, and commercial companies in Tamaulipas.</p>"
+
+- slug: tlaxcala
+  image: states/tlaxcala.jpg
+  title:
+    es: Tlaxcala
+    en: Tlaxcala
+  subtitle:
+    es: Centro Empresarial de Tlaxcala · COPARMEX
+    en: Tlaxcala Business Center · COPARMEX
+  short_description:
+    es: "<p>Centro Empresarial de Tlaxcala perteneciente a la Federación Sur de COPARMEX. Consulta y participa en las votaciones estatales.</p>"
+    en: "<p>Tlaxcala Business Center within COPARMEX's Southern Federation. View and participate in state elections.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Tlaxcala</strong> (Centro Empresarial de Tlaxcala) integra la Federación Sur de la Confederación Patronal de la República Mexicana.</p>
+      <p>Representa y respalda a empresarios tlaxcaltecas de los sectores textil, autopartes, agroindustria, turismo cultural, comercio y servicios, impulsando la profesionalización empresarial y la creación de empleo formal.</p>
+      <p><strong>Sede principal:</strong> Tlaxcala de Xicohténcatl, Tlax. · <strong>Sitio oficial:</strong> <a href="https://coparmextlax.mx/" target="_blank" rel="noopener noreferrer">coparmextlax.mx</a></p>
+    en: >-
+      <p><strong>COPARMEX Tlaxcala</strong> belongs to the Southern Federation, supporting textile, auto-parts, agribusiness, cultural tourism, and retail businesses across Tlaxcala.</p>
+      <p><strong>Headquarters:</strong> Tlaxcala de Xicohténcatl, Tlax. · <strong>Official site:</strong> <a href="https://coparmextlax.mx/" target="_blank" rel="noopener noreferrer">coparmextlax.mx</a></p>
+  developer_group:
+    es: Centro Empresarial de Tlaxcala · COPARMEX
+    en: Tlaxcala Business Center · COPARMEX
+  local_area:
+    es: Tlaxcala de Xicohténcatl, Tlax.
+    en: Tlaxcala de Xicohténcatl, Tlax.
+  meta_scope:
+    es: Estado de Tlaxcala · Federación Sur
+    en: State of Tlaxcala · Southern Federation
+  purpose_of_action:
+    es: "<p>Facilitar procesos electorales verificados y consultas para las empresas socias de COPARMEX Tlaxcala.</p>"
+    en: "<p>Facilitate verified elections and consultations for COPARMEX Tlaxcala member companies.</p>"
+  internal_organisation:
+    es: "<p>Consejo Directivo estatal, Presidencia y comisiones de trabajo vinculadas a la Federación Sur.</p>"
+    en: "<p>State Board of Directors, Presidency, and work commissions linked to the Southern Federation.</p>"
+  composition:
+    es: "<p>Empresas industriales, textiles, comerciales, turísticas y MiPymes afiliadas en Tlaxcala.</p>"
+    en: "<p>Industrial, textile, commercial, tourism, and SME enterprises affiliated in Tlaxcala.</p>"
+
+- slug: veracruz
+  image: states/veracruz.jpg
+  title:
+    es: Veracruz
+    en: Veracruz
+  subtitle:
+    es: Centros Empresariales de Veracruz y Xalapa · COPARMEX
+    en: Veracruz & Xalapa Business Centers · COPARMEX
+  short_description:
+    es: "<p>Presencia estatal mediante COPARMEX Veracruz y COPARMEX Xalapa dentro de la Federación Oaxaca-Veracruz. Participa en tus votaciones.</p>"
+    en: "<p>State presence through COPARMEX Veracruz and COPARMEX Xalapa within the Oaxaca-Veracruz Federation. Participate in your elections.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Veracruz</strong> reúne a los Centros Empresariales de <strong>Veracruz</strong> (zona conurbada portuaria) y <strong>Xalapa</strong>, junto con representaciones regionales en el estado, dentro de la Federación Oaxaca-Veracruz.</p>
+      <p>Acompaña a empresas portuarias, logísticas, agroindustriales, energéticas, turísticas y comerciales, impulsando la competitividad del Golfo de México y la certeza jurídica para la inversión.</p>
+      <p><strong>Sedes principales:</strong> Veracruz y Xalapa, Ver. · <strong>Sitio oficial:</strong> <a href="https://www.coparmexver.org/" target="_blank" rel="noopener noreferrer">coparmexver.org</a></p>
+    en: >-
+      <p><strong>COPARMEX Veracruz</strong> unites the Veracruz port metro and Xalapa Business Centers within the Oaxaca-Veracruz Federation, supporting port logistics, energy, agribusiness, tourism, and commerce along the Gulf Coast.</p>
+      <p><strong>Locations:</strong> Veracruz and Xalapa, Ver. · <strong>Official site:</strong> <a href="https://www.coparmexver.org/" target="_blank" rel="noopener noreferrer">coparmexver.org</a></p>
+  developer_group:
+    es: Centros Empresariales de Veracruz y Xalapa · COPARMEX
+    en: Veracruz & Xalapa Business Centers · COPARMEX
+  local_area:
+    es: Veracruz y Xalapa, Ver.
+    en: Veracruz and Xalapa, Ver.
+  meta_scope:
+    es: Estado de Veracruz · Federación Oaxaca-Veracruz
+    en: State of Veracruz · Oaxaca-Veracruz Federation
+  purpose_of_action:
+    es: "<p>Garantizar votaciones confidenciales con padrón verificado para las empresas afiliadas de Veracruz y Xalapa.</p>"
+    en: "<p>Ensure confidential, roll-verified elections for affiliated companies in Veracruz and Xalapa.</p>"
+  internal_organisation:
+    es: "<p>Centros Empresariales de Veracruz y Xalapa y comisiones técnicas integrados a la Federación Oaxaca-Veracruz.</p>"
+    en: "<p>Veracruz and Xalapa Business Centers and technical commissions within the Oaxaca-Veracruz Federation.</p>"
+  composition:
+    es: "<p>Empresas portuarias, logísticas, energéticas, agropecuarias, comerciales y MiPymes veracruzanas.</p>"
+    en: "<p>Port, logistics, energy, agricultural, commercial, and SME enterprises in Veracruz.</p>"
+
+- slug: yucatan
+  image: states/yucatan.jpg
+  title:
+    es: Yucatán
+    en: Yucatán
+  subtitle:
+    es: Centros Empresariales de Mérida y Valladolid · COPARMEX
+    en: Mérida & Valladolid Business Centers · COPARMEX
+  short_description:
+    es: "<p>Integrado por COPARMEX Mérida y COPARMEX Valladolid dentro de la Federación Sureste. Consulta y participa en las votaciones activas.</p>"
+    en: "<p>Composed of COPARMEX Mérida and COPARMEX Valladolid within the Southeast Federation. View and participate in active elections.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Yucatán</strong> opera a través de los Centros Empresariales de <strong>Mérida</strong> y <strong>Valladolid</strong> dentro de la Federación Sureste de la Confederación Patronal de la República Mexicana.</p>
+      <p>Representa a un ecosistema empresarial dinámico en logística, tecnología, industria alimentaria, turismo patrimonial, comercio y servicios, promoviendo seguridad, sustentabilidad e innovación en la Península de Yucatán.</p>
+      <p><strong>Sedes principales:</strong> Mérida y Valladolid, Yuc. · <strong>Sitio oficial:</strong> <a href="https://coparmexmerida.org.mx/" target="_blank" rel="noopener noreferrer">coparmexmerida.org.mx</a></p>
+    en: >-
+      <p><strong>COPARMEX Yucatán</strong> operates through the Mérida and Valladolid Business Centers in the Southeast Federation, serving logistics, technology, food industry, heritage tourism, and retail businesses.</p>
+      <p><strong>Locations:</strong> Mérida and Valladolid, Yuc. · <strong>Official site:</strong> <a href="https://coparmexmerida.org.mx/" target="_blank" rel="noopener noreferrer">coparmexmerida.org.mx</a></p>
+  developer_group:
+    es: Centros Empresariales de Mérida y Valladolid · COPARMEX
+    en: Mérida & Valladolid Business Centers · COPARMEX
+  local_area:
+    es: Mérida y Valladolid, Yuc.
+    en: Mérida and Valladolid, Yuc.
+  meta_scope:
+    es: Estado de Yucatán · Federación Sureste
+    en: State of Yucatán · Southeast Federation
+  purpose_of_action:
+    es: "<p>Ofrecer un espacio digital seguro para elecciones internas y consultas de las empresas socias de Mérida, Valladolid y Yucatán.</p>"
+    en: "<p>Provide a secure digital space for internal elections and consultations for member companies across Yucatán.</p>"
+  internal_organisation:
+    es: "<p>Centros Empresariales de Mérida y Valladolid, Consejos Directivos y comisiones de trabajo de la Federación Sureste.</p>"
+    en: "<p>Mérida and Valladolid Business Centers, Boards of Directors, and Southeast Federation work commissions.</p>"
+  composition:
+    es: "<p>Empresas tecnológicas, industriales, turísticas, comerciales y MiPymes afiliadas en Yucatán.</p>"
+    en: "<p>Technology, industrial, tourism, commercial, and SME enterprises affiliated in Yucatán.</p>"
+
+- slug: zacatecas
+  image: states/zacatecas.jpg
+  title:
+    es: Zacatecas
+    en: Zacatecas
+  subtitle:
+    es: Centro Empresarial de Zacatecas · COPARMEX
+    en: Zacatecas Business Center · COPARMEX
+  short_description:
+    es: "<p>Centro Empresarial de Zacatecas perteneciente a la Federación Bajío de COPARMEX. Consulta y vota en las elecciones vigentes.</p>"
+    en: "<p>Zacatecas Business Center within COPARMEX's Bajío Federation. View and vote in active elections.</p>"
+  description:
+    es: >-
+      <p><strong>COPARMEX Zacatecas</strong> (Centro Empresarial de Zacatecas) forma parte de la Federación Bajío de la Confederación Patronal de la República Mexicana.</p>
+      <p>Representa y fortalece a las empresas zacatecanas de minería, proveeduría industrial, agroindustria, turismo cultural, comercio y servicios, impulsando el emprendimiento, la seguridad y el empleo formal en la entidad.</p>
+      <p><strong>Sede principal:</strong> Zacatecas, Zac. · <strong>Sitio oficial:</strong> <a href="https://www.coparmexzacatecas.org/" target="_blank" rel="noopener noreferrer">coparmexzacatecas.org</a></p>
+    en: >-
+      <p><strong>COPARMEX Zacatecas</strong> belongs to the Bajío Federation, representing mining, industrial supply, agribusiness, cultural tourism, commerce, and service businesses across Zacatecas.</p>
+      <p><strong>Headquarters:</strong> Zacatecas, Zac. · <strong>Official site:</strong> <a href="https://www.coparmexzacatecas.org/" target="_blank" rel="noopener noreferrer">coparmexzacatecas.org</a></p>
+  developer_group:
+    es: Centro Empresarial de Zacatecas · COPARMEX
+    en: Zacatecas Business Center · COPARMEX
+  local_area:
+    es: Zacatecas, Zac.
+    en: Zacatecas, Zac.
+  meta_scope:
+    es: Estado de Zacatecas · Federación Bajío
+    en: State of Zacatecas · Bajío Federation
+  purpose_of_action:
+    es: "<p>Realizar elecciones internas transparentes y consultas sectoriales para las empresas afiliadas a COPARMEX Zacatecas.</p>"
+    en: "<p>Conduct transparent internal elections and sector consultations for COPARMEX Zacatecas member companies.</p>"
+  internal_organisation:
+    es: "<p>Consejo Directivo estatal, Presidencia y comisiones de trabajo integradas a la Federación Bajío.</p>"
+    en: "<p>State Board of Directors, Presidency, and work commissions integrated into the Bajío Federation.</p>"
+  composition:
+    es: "<p>Empresas mineras, proveedoras, agroindustriales, turísticas, comerciales y MiPymes de Zacatecas.</p>"
+    en: "<p>Mining, supplier, agribusiness, tourism, commercial, and SME enterprises in Zacatecas.</p>"

@@ -55,6 +55,7 @@ module Coparmex
 
     FAKER_SOCIAL_HANDLERS = %w(street pug vice selfies poutine).freeze
     QUERETARO_SLUGS = %w(qro queretaro).freeze
+    HOMEPAGE_MAX_STATES = 6
 
     QUERETARO_ATTRIBUTES = {
       title: {
@@ -67,22 +68,24 @@ module Coparmex
       },
       short_description: {
         "es" => <<~HTML.squish,
-          <p>Comunidad empresarial independiente que representa y respalda a socios y MiPymes de Querétaro.
+          <p>Centro Empresarial del Estado de Querétaro, S.P., fundado el 4 de diciembre de 1978 dentro de la Federación Bajío.
           Consulta y participa en las votaciones activas de tu centro.</p>
         HTML
-        "en" => "<p>Independent business community representing members and SMEs in Queretaro. View and participate in active elections for your local center.</p>"
+        "en" => "<p>Querétaro State Business Center, founded December 4, 1978 within the Bajío Federation. View and participate in active elections for your center.</p>"
       },
       description: {
         "es" => <<~HTML.squish,
-          <p><strong>COPARMEX Querétaro</strong> (Centro Empresarial de Querétaro) forma parte de la red nacional de la Confederación Patronal de la República Mexicana, sindicato patronal independiente, apartidista y de afiliación voluntaria fundado en 1929.</p>
-          <p>Su misión es unir, representar, defender y promover los intereses del sector empresarial queretano, impulsando la competitividad, el Estado de derecho, el fortalecimiento de las MiPymes y el desarrollo sostenible con inclusión y justicia social.</p>
-          <p>A través de sus <strong>Comisiones de Trabajo</strong> especializadas (Agua, Educación, Emprendimiento, Jóvenes Empresarios, Fiscal, Laboral, Seguridad y Turismo, entre otras), las empresas socias analizan propuestas técnicas y participan en la toma de decisiones del Centro Empresarial.</p>
-          <p><strong>Sede:</strong> Av. Fray Luis de León, Fraccionamiento Centro Sur, Santiago de Querétaro, Qro. · <strong>Sitio oficial:</strong> <a href="https://coparmexqro.org/" target="_blank" rel="noopener noreferrer">coparmexqro.org</a></p>
+          <p><strong>COPARMEX Querétaro</strong> (<em>Centro Empresarial del Estado de Querétaro, S.P.</em>) fue establecido legalmente como Sindicato Patronal el <strong>4 de diciembre de 1978</strong> y forma parte de la <strong>Federación Bajío</strong> de la Confederación Patronal de la República Mexicana, sindicato patronal independiente, apartidista y de afiliación voluntaria fundado a nivel nacional el 26 de septiembre de 1929.</p>
+          <p>Su misión es unir, representar, defender y promover los intereses del sector empresarial queretano —micro, pequeñas, medianas y grandes empresas de sectores como aeroespacial, automotriz, tecnologías de información, agroindustria, turismo, comercio y servicios—, impulsando la competitividad, el Estado de derecho, la formalidad laboral y el desarrollo inclusivo.</p>
+          <p><strong>20 Comisiones de Trabajo especializadas:</strong> Agropecuaria, Agua, Comercio Exterior, Compromiso Social Empresarial, Cultura y Desarrollo Inclusivo, Educación, Emprendimiento, Empresarios Jóvenes, Energía, Evolución y Bienestar Empresarial, Fintech, Fiscal, Industrias Creativas, Laboral, Mejora Regulatoria, MiPymes, Salud, Tecnologías de Información, Turismo y Vivienda.</p>
+          <p><strong>Sede oficial:</strong> Av. Fray Luis de León No. 1501, Fraccionamiento Centro Sur, C.P. 76090, Santiago de Querétaro, Qro.<br>
+          <strong>Teléfono:</strong> <a href="tel:+524422482150">+52 (442) 248 2150</a> · <strong>Horario de atención:</strong> Lunes a jueves de 09:00 a 14:00 y de 16:00 a 18:00 hrs.; viernes de 09:00 a 15:00 hrs.<br>
+          <strong>Sitio oficial:</strong> <a href="https://coparmexqro.org/" target="_blank" rel="noopener noreferrer">coparmexqro.org</a></p>
         HTML
         "en" => <<~HTML.squish
-          <p><strong>COPARMEX Queretaro</strong> (Centro Empresarial de Querétaro) is part of the national network of the Mexican Employers' Confederation, an independent, non-partisan employers' organization founded in 1929.</p>
-          <p>It represents local businesses and SMEs across Queretaro through specialized work commissions covering Water, Education, Entrepreneurship, Young Entrepreneurs, Tax, Labor, Security, and Tourism.</p>
-          <p><strong>Location:</strong> Av. Fray Luis de León, Centro Sur, Santiago de Querétaro · <strong>Official site:</strong> <a href="https://coparmexqro.org/" target="_blank" rel="noopener noreferrer">coparmexqro.org</a></p>
+          <p><strong>COPARMEX Querétaro</strong> (<em>Centro Empresarial del Estado de Querétaro, S.P.</em>) was legally established on <strong>December 4, 1978</strong> as part of the <strong>Bajío Federation</strong> of the Mexican Employers' Confederation.</p>
+          <p>It represents micro, small, medium, and large businesses across Querétaro's aerospace, automotive, IT, agribusiness, tourism, trade, and service sectors through 20 specialized work commissions.</p>
+          <p><strong>Headquarters:</strong> Av. Fray Luis de León No. 1501, Centro Sur, C.P. 76090, Santiago de Querétaro, Qro. · <strong>Phone:</strong> +52 (442) 248 2150 · <strong>Official site:</strong> <a href="https://coparmexqro.org/" target="_blank" rel="noopener noreferrer">coparmexqro.org</a></p>
         HTML
       }
     }.freeze
@@ -146,7 +149,7 @@ module Coparmex
       states = scope.find_or_initialize_by(manifest_name: "highlighted_assemblies")
       states.weight = 2
       states.published_at ||= now
-      states.settings = { "max_results" => 32 }
+      states.settings = { "max_results" => HOMEPAGE_MAX_STATES }
       states.save!
 
       %w(coparmex_voting_process coparmex_institutional_trust coparmex_help_faq).each_with_index do |manifest_name, index|
