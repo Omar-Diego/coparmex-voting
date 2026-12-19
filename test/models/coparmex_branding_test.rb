@@ -78,7 +78,7 @@ class CoparmexBrandingTest < ActiveSupport::TestCase
     assert hero.images_container.background_image.attached?
 
     states = published_blocks.find_by!(manifest_name: "highlighted_assemblies")
-    assert_equal 32, states.settings.max_results
+    assert_equal Coparmex::BrandingConfigurator::HOMEPAGE_MAX_STATES, states.settings.max_results
 
     assert_equal "Querétaro", @qro_assembly.title["es"]
     assert_equal "Centro Empresarial de Querétaro · COPARMEX", @qro_assembly.subtitle["es"]
